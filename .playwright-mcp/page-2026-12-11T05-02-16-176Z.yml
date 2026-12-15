@@ -1,0 +1,292 @@
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - link [ref=e1467] [cursor=pointer]:
+        - /url: /labs/
+        - img "Tata 1mg logo" [ref=e1468]
+      - generic [ref=e8]:
+        - link "MEDICINES" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - link "LAB TESTS" [active] [ref=e11] [cursor=pointer]:
+          - /url: /labs/
+        - link "CONSULT DOCTORS" [ref=e13] [cursor=pointer]:
+          - /url: /online-doctor-consultation
+        - link "CANCER CARE" [ref=e15] [cursor=pointer]:
+          - /url: /cancer-care/home
+        - link "AYURVEDA" [ref=e17] [cursor=pointer]:
+          - /url: /ayurveda
+        - link "PARTNERSHIPS" [ref=e19] [cursor=pointer]:
+          - /url: /partnerships
+        - link "CORPORATES" [ref=e21] [cursor=pointer]:
+          - /url: /partnerships/corporate-wellness
+        - link "CARE PLAN SAVE MORE" [ref=e1469] [cursor=pointer]:
+          - /url: https://www.1mg.com/subscription-plan/myplan
+          - generic [ref=e24]: CARE PLAN
+          - generic [ref=e1470]: SAVE MORE
+    - generic [ref=e25]:
+      - generic [ref=e27]:
+        - link "Login" [ref=e28]
+        - generic [ref=e30]: "|"
+        - link "Signup" [ref=e31]
+      - link [ref=e1471] [cursor=pointer]:
+        - /url: /labs/cart
+        - img "cart icon" [ref=e1472]
+      - link "Need Help?" [ref=e36] [cursor=pointer]:
+        - /url: /help
+  - main [ref=e3525]:
+    - main "Labs Home Page" [ref=e3526]:
+      - generic [ref=e3527]:
+        - generic [ref=e3530]:
+          - generic [ref=e3531]:
+            - heading "Book lab tests online from trusted and certified labs" [level=1] [ref=e3532]
+            - generic [ref=e3534]:
+              - textbox "Search city" [ref=e3539]: Gurgaon
+              - textbox "Search tests or full body checkups" [ref=e3545]
+            - generic [ref=e3547]:
+              - button "Book via <b>Phone Call</b>" [ref=e3548] [cursor=pointer]:
+                - generic [ref=e3549]: Book via Phone Call
+              - button "Quick <b>Order</b>" [ref=e3550] [cursor=pointer]:
+                - generic [ref=e3551]: Quick Order
+              - button "Book via <b>Whatsapp</b>" [ref=e3552] [cursor=pointer]:
+                - generic [ref=e3553]: Book via Whatsapp
+            - generic [ref=e3554]:
+              - heading "Find tests & packages for your needs" [level=2] [ref=e3556]
+              - generic [ref=e3557]:
+                - generic [ref=e3558]:
+                  - link [ref=e3559] [cursor=pointer]:
+                    - /url: /labs/tests?test_type=package&browse_by=health-categories&browse_by_id=full-body-check-up-62
+                    - heading "Full Body Packages" [level=3] [ref=e3561]:
+                      - text: Full Body
+                      - generic [ref=e3562]: Packages
+                  - link [ref=e3563] [cursor=pointer]:
+                    - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=radiology-test-567
+                    - heading "X Rays, Scans & More" [level=3] [ref=e3565]:
+                      - text: X Rays, Scans &
+                      - generic [ref=e3566]: More
+                - generic [ref=e3567]:
+                  - link [ref=e3568] [cursor=pointer]:
+                    - /url: /labs/tests?test_type=package&browse_by=health-categories&browse_by_id=fever-55
+                    - heading "Fever Tests" [level=3] [ref=e3570]
+                  - link [ref=e3571] [cursor=pointer]:
+                    - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=diabetes-test-509
+                    - heading "Diabetes Tests" [level=3] [ref=e3573]
+                  - link [ref=e3574] [cursor=pointer]:
+                    - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=vitamin-tests-68
+                    - heading "Vitamins Tests" [level=3] [ref=e3576]
+          - generic [ref=e3580]:
+            - generic [ref=e3581]:
+              - generic [ref=e3583]:
+                - generic [ref=e3584]: Trusted NABL certified labs
+                - generic [ref=e3585]: Hygienic & safety assured testing
+              - generic [ref=e3587]:
+                - generic [ref=e3588]: Home sample collection
+                - generic [ref=e3589]: Safe pickup at your doorstep
+            - generic [ref=e3590]:
+              - generic [ref=e3592]:
+                - generic [ref=e3593]: Wide coverage across india
+                - generic [ref=e3594]: Most trusted service in 75+ cities
+              - generic [ref=e3596]:
+                - generic [ref=e3597]: Fast, accurate reports
+                - generic [ref=e3598]: Doctor-verified, delivered on time
+        - generic [ref=e3615]:
+          - generic [ref=e3617]:
+            - button "Previous" [ref=e3618] [cursor=pointer]
+            - button "Next" [ref=e3619] [cursor=pointer]
+          - generic [ref=e3620]:
+            - generic:
+              - img "NABL Labs" [ref=e3623] [cursor=pointer]
+              - img "CAP Accredited" [ref=e3626] [cursor=pointer]
+              - img "Bharose ka Badge" [ref=e3629] [cursor=pointer]
+              - img "Trust what you see" [ref=e3632] [cursor=pointer]
+              - img "National Reference Lab" [ref=e3635] [cursor=pointer]
+          - button "Pause auto-scroll" [ref=e3639] [cursor=pointer]: ⏸
+        - generic [ref=e3655]:
+          - heading "How does home sample collection work?" [level=2] [ref=e3657]
+          - generic [ref=e3659]:
+            - generic [ref=e3661]:
+              - heading "Easy online booking" [level=3] [ref=e3662]
+              - paragraph [ref=e3663]: Search for tests and packages, book your preferred time slot and enter your address for seamless at-home lab tests.
+            - generic [ref=e3665]:
+              - heading "Live tracking of phlebotomist" [level=3] [ref=e3666]
+              - paragraph [ref=e3667]: Track our trained phlebotomist's real time location for seamless sample collection.
+            - generic [ref=e3669]:
+              - heading "Safe Sample Collection" [level=3] [ref=e3670]
+              - paragraph [ref=e3671]: Our phlebotomists follow strict safety protocols to collect samples safely at home and on time.
+            - generic [ref=e3673]:
+              - heading "Sample received at lab" [level=3] [ref=e3674]
+              - paragraph [ref=e3675]: Samples are transported securely to our accredited labs with world-class machines for testing by qualified experts.
+            - generic [ref=e3677]:
+              - heading "Quick, Doctor-Verified Reports" [level=3] [ref=e3678]
+              - paragraph [ref=e3679]: Get doctor-approved reports via email and WhatsApp, with options for doctor follow-ups and AI insights.
+        - generic [ref=e3683]:
+          - heading "Download the Tata 1mg app. Trusted healthcare, at your fingertips." [level=2] [ref=e3684]
+          - heading "Book tests, track reports, and get AI-powered health insights." [level=3] [ref=e3685]
+          - generic [ref=e3686]:
+            - generic [ref=e3687]:
+              - generic [ref=e3688] [cursor=pointer]
+              - generic [ref=e3689] [cursor=pointer]
+            - generic [ref=e3690]: or
+        - generic [ref=e3697]:
+          - button [ref=e3698] [cursor=pointer]:
+            - 'heading "Keep your health in check with Tata 1mg: Lab tests just a click away" [level=2] [ref=e3699]'
+            - img "Toggle sections" [ref=e3700]
+          - generic:
+            - generic [ref=e3701]:
+              - heading "Tata 1mg brings care to health" [level=2] [ref=e3702]
+              - paragraph [ref=e3704]: Tata 1mg is India's leading digital healthcare platform. From ordering medicines online to consulting doctors online, Tata 1mg is that one place that aims to fulfill all your health needs within the comfort of your home. In fact, you don't even need to visit the diagnostic labs to get tests done. Tata 1mg has got that covered too.
+            - generic [ref=e3705]:
+              - 'heading "Tata 1mg: Lab tests now at your doorstep" [level=2] [ref=e3706]'
+              - generic [ref=e3707]:
+                - paragraph [ref=e3708]: Spending hours in a queue at a diagnostic lab or a hospital is now a thing of the past. With more than 45,00,000 lab tests booked, Tata 1mg labs is on a mission to give you a flawless healthcare experience by bringing 'care' to 'health'.
+                - paragraph [ref=e3709]: With Tata 1mg labs, you can choose the diagnostic lab of your preference and get the hassle-free experience of a diagnostic center at the comfort of your home.
+                - paragraph [ref=e3710]: You can choose the diagnostic lab of your choice and get your lab tests done at discounted prices with the quality of service kept intact.
+                - paragraph [ref=e3711]: Wondering how to book a lab test? It's simple. You just need to search and add your tests, select the lab of your choice and schedule your test as per your suitable time slot. Once your test gets confirmed, a phlebotomist will be assigned to collect a sample from your home.
+            - generic [ref=e3712]:
+              - heading "Need more help?" [level=2] [ref=e3713]
+              - paragraph [ref=e3715]:
+                - text: Just give us a
+                - strong [ref=e3716]: call (18002122323)
+                - text: and we will help you complete your order.
+            - generic [ref=e3717]:
+              - 'heading "Certified labs: For accessible and affordable experience" [level=2] [ref=e3718]'
+              - paragraph [ref=e3720]: We partner with various recognized diagnostic labs to make sure that you have a safe and smooth experience. To ensure quality and hygiene in sample collection and high accuracy in results, we partner with labs that are certified by international bodies like ISO (International Organization for Standardization), NABL (National Accreditation Board for testing and calibration laboratories) and CAP (College of American Pathologists).
+            - generic [ref=e3721]:
+              - heading "The services we offer" [level=2] [ref=e3722]
+              - generic [ref=e3723]:
+                - paragraph [ref=e3724]: As India's leading digital healthcare platforms, your health is our utmost priority. Apart from facilitating pathological tests, Tata 1mg is your one-stop place for booking radiology tests such as MRIs and CT scans. Not just this, we also offer a free package of diabetes tests for members of the Diabetes Care Plan.
+                - paragraph [ref=e3725]: With a presence in cities like Delhi, Gurgaon, Noida, Mumbai, Pune, Hyderabad, Bangalore, Chennai, etc., through Tata 1mg, you can avail over 2,000 tests and get tested by 120+ top, verified labs at the best prices. You even have the option to compare tests and packages based on prices and lab ratings and choose accordingly.
+                - paragraph [ref=e3726]: Need help with lab test results? Talk to more than 20 kinds of specialists on Tata 1mg and get your results verified by them.
+                - paragraph [ref=e3727]: We have been making healthcare affordable and accessible since the day we started. We aim to bring care to health and continue doing so until everyone is well.
+                - paragraph [ref=e3728]: Customer centricity is the core of our values. Our team of highly trained and experienced doctors, phlebotomists and pharmacists look into each order to give you a fulfilling experience.
+                - paragraph [ref=e3729]:
+                  - strong [ref=e3730]: Explore our labs now and book your tests today. Stay Healthy!
+  - generic [ref=e3389]:
+    - generic [ref=e3391]:
+      - generic [ref=e3392]: India’s largest healthcare platform
+      - generic [ref=e3393]:
+        - generic [ref=e3394]:
+          - generic [ref=e3395]:
+            - generic [ref=e3396]: 260m+
+            - generic [ref=e3397]: Visitors
+          - img "order stats" [ref=e3399]
+        - generic [ref=e3400]:
+          - generic [ref=e3401]:
+            - generic [ref=e3402]: 31m+
+            - generic [ref=e3403]: Orders Delivered
+          - img "order stats" [ref=e3405]
+        - generic [ref=e3406]:
+          - generic [ref=e3407]:
+            - generic [ref=e3408]: 1800+
+            - generic [ref=e3409]: Cities
+          - img "order stats" [ref=e3411]
+    - generic [ref=e3412]:
+      - generic [ref=e3413]:
+        - generic [ref=e3414]:
+          - generic [ref=e3415]: Know Us
+          - generic [ref=e3416]:
+            - link "About Us" [ref=e3417] [cursor=pointer]:
+              - /url: /aboutUs
+            - link "Contact Us" [ref=e3419] [cursor=pointer]:
+              - /url: /contactUs
+            - link "Press Coverage" [ref=e3421] [cursor=pointer]:
+              - /url: /press-coverage
+            - link "Careers" [ref=e3423] [cursor=pointer]:
+              - /url: /jobs
+            - link "Trust, Safety and Transparency" [ref=e3425] [cursor=pointer]:
+              - /url: /trust-transparency
+            - link "Business Partnership" [ref=e3427] [cursor=pointer]:
+              - /url: https://partners.1mg.com
+            - link "Become a Health Partner" [ref=e3429] [cursor=pointer]:
+              - /url: /healthpartner
+            - link "Corporate Governance" [ref=e3431] [cursor=pointer]:
+              - /url: /corporategovernance
+        - generic [ref=e3433]:
+          - generic [ref=e3434]: Our Policies
+          - generic [ref=e3435]:
+            - link "Privacy Policy" [ref=e3436] [cursor=pointer]:
+              - /url: /PrivacyPolicy
+            - link "Terms and Conditions" [ref=e3438] [cursor=pointer]:
+              - /url: /Tnc
+            - link "Editorial Policy" [ref=e3440] [cursor=pointer]:
+              - /url: /editorial-policy-processes
+            - link "Return Policy" [ref=e3442] [cursor=pointer]:
+              - /url: /return-policy
+            - link "IP Policy" [ref=e3444] [cursor=pointer]:
+              - /url: /ip-policy
+            - link "Grievance Redressal Policy" [ref=e3446] [cursor=pointer]:
+              - /url: /grievance-redressal-policy
+            - link "Fake Jobs and Fraud Disclaimer" [ref=e3448] [cursor=pointer]:
+              - /url: /FakeJobsAndFraudDisclaimer
+        - generic [ref=e3450]:
+          - generic [ref=e3451]: Our Services
+          - generic [ref=e3452]:
+            - link "Order Medicines" [ref=e3453] [cursor=pointer]:
+              - /url: /
+            - link "Book Lab Tests" [ref=e3455] [cursor=pointer]:
+              - /url: /labs
+            - link "Consult a Doctor" [ref=e3457] [cursor=pointer]:
+              - /url: /online-doctor-consultation
+            - link "Ayurveda Articles" [ref=e3459] [cursor=pointer]:
+              - /url: /ayurveda
+            - link "Hindi Articles" [ref=e3461] [cursor=pointer]:
+              - /url: /hi/patanjali
+            - link "Care Plan" [ref=e3463] [cursor=pointer]:
+              - /url: /subscription-plan/subscriptions
+            - link "NABH" [ref=e3465] [cursor=pointer]:
+              - /url: /nabh
+        - generic [ref=e3467]:
+          - generic [ref=e3468]: Connect
+          - generic [ref=e3469]: Social Links
+          - generic [ref=e3470]:
+            - link "Visit us on facebook" [ref=e3472] [cursor=pointer]:
+              - /url: https://www.facebook.com/1mgOfficial
+            - link "Visit us on instagram" [ref=e3474] [cursor=pointer]:
+              - /url: https://www.instagram.com/1mgofficialpage/
+            - link "Visit us on twitter" [ref=e3476] [cursor=pointer]:
+              - /url: https://twitter.com/1mgofficial
+            - link "Visit us on youtube" [ref=e3478] [cursor=pointer]:
+              - /url: https://www.youtube.com/c/1mgofficial
+            - link "Visit us on linkedin" [ref=e3480] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/1mg
+            - link "Visit us on medium" [ref=e3482] [cursor=pointer]:
+              - /url: https://medium.com/1mgofficial
+        - generic [ref=e3483]:
+          - generic [ref=e3484]: Download the Tata 1mg app
+          - link "Download app from google_play" [ref=e3485] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.aranoah.healthkart.plus
+          - link "Download app from app_store" [ref=e3486] [cursor=pointer]:
+            - /url: https://itunes.apple.com/in/app/1mg/id554578419?mt=8
+      - generic [ref=e3487]:
+        - generic [ref=e3489]:
+          - generic [ref=e3490]: Reliable
+          - generic [ref=e3491]: All products displayed on Tata 1mg are procured from verified and licensed pharmacies. All labs listed on the platform are accredited
+        - generic [ref=e3493]:
+          - generic [ref=e3494]: Secure
+          - generic [ref=e3495]: Tata 1mg uses Secure Sockets Layer (SSL) 128-bit encryption and is Payment Card Industry Data Security Standard (PCI DSS) compliant
+        - generic [ref=e3497]:
+          - generic [ref=e3498]: Affordable
+          - generic [ref=e3499]: Find affordable medicine substitutes, save up to 50% on health products, up to 80% off on lab tests and free doctor consultations.
+      - generic [ref=e3501]:
+        - generic:
+          - link "Certification Badge"
+        - generic [ref=e3502]: India's only LegitScript and ISO/ IEC 27001:2022 certified online healthcare platform
+      - generic [ref=e3504]:
+        - button "Know more about Tata 1mg Accordion" [ref=e3505] [cursor=pointer]:
+          - generic [ref=e3506]:
+            - generic [ref=e3507]: Know more about Tata 1mg
+            - img "Accordion" [ref=e3509]
+        - generic:
+          - generic [ref=e3510]:
+            - generic [ref=e3511]: Access medical and health information
+            - generic [ref=e3512]: Tata 1mg provides you with medical information which is curated, written and verified by experts, accurate and trustworthy. Our experts create high-quality content about medicines, diseases, lab investigations, Over-The-Counter (OTC) health products, Ayurvedic herbs/ingredients, and alternative remedies.
+          - generic [ref=e3513]:
+            - generic [ref=e3514]: Order medicines online
+            - generic [ref=e3515]: Get free medicine home delivery in over 1800 cities across India. You can also order Ayurvedic, Homeopathic and other Over-The-Counter (OTC) health products. Your safety is our top priority. All products displayed on Tata 1mg are procured from verified and licensed pharmacies.
+          - generic [ref=e3516]:
+            - generic [ref=e3517]: Book lab tests
+            - generic [ref=e3518]: Book any lab tests and preventive health packages from certified labs and get tested from the comfort of your home. Enjoy free home sample collection, view reports online and consult a doctor online for free.
+          - generic [ref=e3519]:
+            - generic [ref=e3520]: Consult a doctor online
+            - generic [ref=e3521]: Got a health query? Consult doctors online from the comfort of your home for free. Chat privately with our registered medical specialists to connect directly with verified doctors. Your privacy is guaranteed.
+      - generic [ref=e3522]: © 2026 Tata 1mg. All rights reserved. All medicines are dispensed in compliance with the Drugs and Cosmetics Act, 1940 and Drugs and Cosmetics Rules, 1945. We do not process requests for Schedule X and habit forming drugs.
+      - generic [ref=e3523]: Our payment partners

@@ -1,0 +1,50 @@
+- generic [ref=f35e2]:
+  - generic [ref=f35e3]:
+    - generic [ref=f35e5]:
+      - generic [ref=f35e6]:
+        - link [ref=f35e7] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f35e8]:
+          - link "MEDICINES" [ref=f35e9] [cursor=pointer]:
+            - /url: /
+          - link "LAB TESTS" [ref=f35e11] [cursor=pointer]:
+            - /url: /labs/
+          - link "CONSULT DOCTORS" [ref=f35e13] [cursor=pointer]:
+            - /url: /online-doctor-consultation
+          - link "CANCER CARE" [ref=f35e15] [cursor=pointer]:
+            - /url: /cancer-care/home
+          - link "AYURVEDA" [ref=f35e17] [cursor=pointer]:
+            - /url: /ayurveda
+          - link "PARTNERSHIPS" [ref=f35e19] [cursor=pointer]:
+            - /url: /partnerships
+          - link "CORPORATES" [ref=f35e21] [cursor=pointer]:
+            - /url: /partnerships/corporate-wellness
+          - link "CARE PLAN" [ref=f35e23] [cursor=pointer]:
+            - /url: /subscription-plan/subscriptions
+      - generic [ref=f35e25]:
+        - generic [ref=f35e27]:
+          - link "Login" [ref=f35e28]
+          - generic [ref=f35e30]: "|"
+          - link "Signup" [ref=f35e31]
+        - link "Offers" [ref=f35e33] [cursor=pointer]:
+          - /url: /offers
+        - link [ref=f35e35] [cursor=pointer]:
+          - /url: /cart
+        - link "Need Help?" [ref=f35e36] [cursor=pointer]:
+          - /url: /help
+    - generic [ref=f35e39]:
+      - generic [ref=f35e40]:
+        - generic [ref=f35e41]:
+          - generic [ref=f35e42]: Enter your city
+          - textbox "Enter your city" [ref=f35e44]: Gurgaon
+        - generic [ref=f35e45]:
+          - generic [ref=f35e46]: Search for Medicines and Health Products
+          - textbox "Search for Medicines and Health Products" [ref=f35e47]
+          - generic [ref=f35e48] [cursor=pointer]
+      - generic [ref=f35e49]:
+        - generic [ref=f35e50]: QUICK BUY! Get up to 25% off on medicines*
+        - link [ref=f35e52] [cursor=pointer]:
+          - /url: /done-in-one/prescription-order
+          - button "Quick order" [ref=f35e53]
+    - list [ref=f35e57]
+  - main [ref=f35e68]

@@ -1,0 +1,56 @@
+- generic [ref=f49e2]:
+  - generic [ref=f49e3]:
+    - generic [ref=f49e5]:
+      - generic [ref=f49e6]:
+        - link [ref=f49e7] [cursor=pointer]:
+          - /url: /
+          - img "Tata 1mg logo" [ref=f49e8]
+        - generic [ref=f49e9]:
+          - link "MEDICINES" [ref=f49e10] [cursor=pointer]:
+            - /url: /
+          - link "LAB TESTS" [ref=f49e12] [cursor=pointer]:
+            - /url: /labs/
+          - link "CONSULT DOCTORS" [ref=f49e14] [cursor=pointer]:
+            - /url: /online-doctor-consultation
+          - link "CANCER CARE" [ref=f49e16] [cursor=pointer]:
+            - /url: /cancer-care/home
+          - link "AYURVEDA" [ref=f49e18] [cursor=pointer]:
+            - /url: /ayurveda
+          - link "PARTNERSHIPS" [ref=f49e20] [cursor=pointer]:
+            - /url: /partnerships
+          - link "CORPORATES" [ref=f49e22] [cursor=pointer]:
+            - /url: /partnerships/corporate-wellness
+          - link "CARE PLAN" [ref=f49e24] [cursor=pointer]:
+            - /url: /subscription-plan/subscriptions
+      - generic [ref=f49e26]:
+        - generic [ref=f49e28]:
+          - link "Login" [ref=f49e29]
+          - generic [ref=f49e31]: "|"
+          - link "Signup" [ref=f49e32]
+        - link "Offers" [ref=f49e34] [cursor=pointer]:
+          - /url: /offers
+        - link [ref=f49e36] [cursor=pointer]:
+          - /url: /cart
+          - img "cart icon" [ref=f49e37]
+        - link "Need Help?" [ref=f49e38] [cursor=pointer]:
+          - /url: /help
+    - generic [ref=f49e41]:
+      - generic [ref=f49e42]:
+        - generic [ref=f49e43]:
+          - img "Location Icon" [ref=f49e44]
+          - generic [ref=f49e45]: Enter your city
+          - textbox "Enter your city" [ref=f49e47]: Gurgaon
+          - img "GPS icon" [ref=f49e48]
+        - generic [ref=f49e49]:
+          - generic [ref=f49e50]: Search for Medicines and Health Products
+          - textbox "Search for Medicines and Health Products" [ref=f49e51]
+          - img "search icon" [ref=f49e53] [cursor=pointer]
+      - generic [ref=f49e54]:
+        - generic [ref=f49e55]:
+          - img "quick order" [ref=f49e56]
+          - generic [ref=f49e57]: QUICK BUY! Get up to 25% off on medicines*
+        - link [ref=f49e58] [cursor=pointer]:
+          - /url: /done-in-one/prescription-order
+          - button "Quick order" [ref=f49e59]
+    - list [ref=f49e63]
+  - main [ref=f49e74]

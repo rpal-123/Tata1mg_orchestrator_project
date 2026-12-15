@@ -1,0 +1,84 @@
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - link [ref=e1467] [cursor=pointer]:
+      - /url: /labs/
+      - img "Tata 1mg logo" [ref=e1468]
+    - link "Need Help?" [ref=e36] [cursor=pointer]:
+      - /url: /help
+  - main [ref=e4207]:
+    - generic [ref=e4208]:
+      - heading "Cart" [level=1] [ref=e4209]
+      - generic [ref=e4210]:
+        - generic [ref=e4211]:
+          - generic [ref=e4213]:
+            - generic [ref=e4214]:
+              - generic [ref=e4215]:
+                - generic [ref=e4216]: 1 test added
+                - generic [ref=e4217]: Selected lab
+              - button "Add more tests" [ref=e4219] [cursor=pointer]:
+                - img "icon" [ref=e4220]
+            - link "Tata 1mg Labs Laboratory" [ref=e4222]:
+              - generic [ref=e4223]:
+                - generic [ref=e4225]:
+                  - generic [ref=e4226]: Tata 1mg Labs
+                  - generic [ref=e4227]: Laboratory
+                - generic:
+                  - button
+            - link "Comprehensive Gold Full Body Checkup with Smart Report ₹2499 ₹4998 50% off Remove" [ref=e4231] [cursor=pointer]:
+              - /url: /labs/test/Comprehensive-Gold-Full-Body-Checkup-with-Smart-Report-2763?cart_flow=labsDlsCart
+              - generic [ref=e4232]:
+                - generic [ref=e4234]:
+                  - generic [ref=e4235]: Comprehensive Gold Full Body Checkup with Smart Report
+                  - generic [ref=e4236]:
+                    - generic [ref=e4237]: ₹2499
+                    - generic [ref=e4238]: ₹4998
+                    - generic [ref=e4239]: 50% off
+                - button "Remove" [ref=e4241]
+          - generic [ref=e4247]:
+            - text: Tata 1mg is a technology platform to facilitate transaction of business for pathology and radiology tests through various diagnostic lab service providers. For details, read
+            - link "terms and conditions" [ref=e4249] [cursor=pointer]:
+              - /url: https://www.1mg.com/Tnc
+        - generic [ref=e4252]:
+          - generic [ref=e4255] [cursor=pointer]:
+            - generic [ref=e4256]:
+              - img "coupon" [ref=e4257]
+              - generic [ref=e4258]: View all coupon
+            - img "chevron right" [ref=e4259]
+          - generic [ref=e4263]:
+            - generic [ref=e4264]: Bill summary
+            - generic [ref=e4266]:
+              - generic [ref=e4268]:
+                - paragraph [ref=e4272]: Cart MRP
+                - paragraph [ref=e4274]: ₹4998
+              - generic [ref=e4276]:
+                - generic [ref=e4278]:
+                  - paragraph [ref=e4280]: Total discount
+                  - button "info_icon" [ref=e4283] [cursor=pointer]:
+                    - img "more info" [ref=e4285]
+                - paragraph [ref=e4287]: "-₹2499"
+            - generic [ref=e4290]:
+              - generic [ref=e4291]: To be paid
+              - generic [ref=e4292]: ₹2499
+          - generic [ref=e4296]:
+            - heading "Value add-ons" [level=2] [ref=e4297]
+            - generic [ref=e4298]: Amplify your experience with these additional services
+            - generic [ref=e4300]:
+              - generic [ref=e4302]:
+                - generic [ref=e4303]: Hard copy of reports
+                - generic [ref=e4305]: Reports will be delivered within 3-4 working days. Hard copy charges are non-refundable once the reports have been dispatched.
+                - generic [ref=e4306]: ₹150 per person
+              - checkbox [ref=e4311] [cursor=pointer]
+          - generic [ref=e4314]:
+            - generic [ref=e4317]:
+              - generic [ref=e4319]:
+                - generic [ref=e4320]: Sample Collection from
+                - generic [ref=e4321]: Gurgaon
+              - generic [ref=e4322]: Add Address
+            - button "Continue" [ref=e4328] [cursor=pointer]
+          - generic [ref=e4330]:
+            - generic [ref=e4334]:
+              - generic [ref=e4336]:
+                - generic [ref=e4337]: Sample Collection from
+                - generic [ref=e4338]: Gurgaon
+              - generic [ref=e4339]: Add Address
+            - button "Continue" [ref=e4344] [cursor=pointer]

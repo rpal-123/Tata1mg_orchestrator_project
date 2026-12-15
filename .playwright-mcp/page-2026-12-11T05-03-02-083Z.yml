@@ -1,0 +1,114 @@
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - link [ref=e1467] [cursor=pointer]:
+      - /url: /labs/
+      - img "Tata 1mg logo" [ref=e1468]
+    - link "Need Help?" [ref=e36] [cursor=pointer]:
+      - /url: /help
+  - main [ref=e4207]:
+    - generic [ref=e4208]:
+      - heading "Cart" [level=1] [ref=e4209]
+      - generic [ref=e4210]:
+        - generic [ref=e4211]:
+          - generic [ref=e4213]:
+            - generic [ref=e4214]:
+              - generic [ref=e4215]:
+                - generic [ref=e4216]: 1 test added
+                - generic [ref=e4217]: Selected lab
+              - button "Add more tests" [ref=e4219] [cursor=pointer]:
+                - img "icon" [ref=e4220]
+            - link "Tata 1mg Labs Laboratory" [ref=e4222]:
+              - generic [ref=e4223]:
+                - generic [ref=e4225]:
+                  - generic [ref=e4226]: Tata 1mg Labs
+                  - generic [ref=e4227]: Laboratory
+                - generic:
+                  - button
+            - link "Comprehensive Gold Full Body Checkup with Smart Report ₹2499 ₹4998 50% off Remove" [ref=e4231] [cursor=pointer]:
+              - /url: /labs/test/Comprehensive-Gold-Full-Body-Checkup-with-Smart-Report-2763?cart_flow=labsDlsCart
+              - generic [ref=e4232]:
+                - generic [ref=e4234]:
+                  - generic [ref=e4235]: Comprehensive Gold Full Body Checkup with Smart Report
+                  - generic [ref=e4236]:
+                    - generic [ref=e4237]: ₹2499
+                    - generic [ref=e4238]: ₹4998
+                    - generic [ref=e4239]: 50% off
+                - button "Remove" [ref=e4241]
+          - generic [ref=e4247]:
+            - text: Tata 1mg is a technology platform to facilitate transaction of business for pathology and radiology tests through various diagnostic lab service providers. For details, read
+            - link "terms and conditions" [ref=e4347] [cursor=pointer]:
+              - /url: https://www.1mg.com/Tnc
+        - generic [ref=e4252]:
+          - generic [ref=e4255] [cursor=pointer]:
+            - generic [ref=e4256]:
+              - img "coupon" [ref=e4257]
+              - generic [ref=e4258]: View all coupon
+            - img "chevron right" [ref=e4259]
+          - generic [ref=e4263]:
+            - generic [ref=e4264]: Bill summary
+            - generic [ref=e4266]:
+              - generic [ref=e4268]:
+                - paragraph [ref=e4348]: Cart MRP
+                - paragraph [ref=e4349]: ₹4998
+              - generic [ref=e4276]:
+                - generic [ref=e4278]:
+                  - paragraph [ref=e4350]: Total discount
+                  - button "info_icon" [ref=e4283] [cursor=pointer]:
+                    - img "more info" [ref=e4285]
+                - paragraph [ref=e4351]: "-₹2499"
+            - generic [ref=e4290]:
+              - generic [ref=e4291]: To be paid
+              - generic [ref=e4292]: ₹2499
+          - generic [ref=e4296]:
+            - heading "Value add-ons" [level=2] [ref=e4297]
+            - generic [ref=e4298]: Amplify your experience with these additional services
+            - generic [ref=e4300]:
+              - generic [ref=e4302]:
+                - generic [ref=e4303]: Hard copy of reports
+                - generic [ref=e4305]: Reports will be delivered within 3-4 working days. Hard copy charges are non-refundable once the reports have been dispatched.
+                - generic [ref=e4306]: ₹150 per person
+              - checkbox [ref=e4311] [cursor=pointer]
+          - generic [ref=e4314]:
+            - generic [ref=e4317]:
+              - generic [ref=e4319]:
+                - generic [ref=e4320]: Sample Collection from
+                - generic [ref=e4321]: Gurgaon
+              - generic [ref=e4322]: Add Address
+            - button "Continue" [ref=e4328] [cursor=pointer]
+  - dialog "Dialog window" [ref=e4353]:
+    - generic [ref=e4356]:
+      - generic [ref=e4360]:
+        - generic [ref=e4362]:
+          - generic [ref=e4364]: Make Healthcare Simpler
+          - generic [ref=e4365]: Get medicine information, order medicines, book lab tests and consult doctors online from the comfort of your home.
+        - generic [ref=e4367]:
+          - generic [ref=e4369]: Know Your Medicines
+          - generic [ref=e4370]: View medicine information like usage, side effects and cheaper substitutes before you take them.
+        - generic [ref=e4372]:
+          - generic [ref=e4374]: Medicines, Home Delivered
+          - generic [ref=e4375]: Order any medicine or health product and we’ll deliver it for free. Enjoy discounts on everything.
+        - generic [ref=e4377]:
+          - generic [ref=e4379]: Lab Tests at Home
+          - generic [ref=e4380]: Book any test from any lab. We'll collect the sample and send the reports. Save up to 80% every time.
+        - generic [ref=e4382]:
+          - generic [ref=e4384]: Health Related Queries?
+          - generic [ref=e4385]: Consult our certified doctors from anywhere, anytime, and for free. We guarantee your privacy.
+      - generic [ref=e4393]:
+        - button "Close login popup" [ref=e4396] [cursor=pointer]:
+          - img "Close icon" [ref=e4397]
+        - generic [ref=e4399]:
+          - generic [ref=e4400]:
+            - text: Login
+            - generic [ref=e4401]: Get access to your orders, lab tests & doctor consultations
+            - generic [ref=e4404]:
+              - generic: Enter Your mobile number or email
+              - textbox "Enter Your mobile number or email" [active] [ref=e4406]
+          - generic [ref=e4408]:
+            - button "Send OTP" [ref=e4409] [cursor=pointer]
+            - generic [ref=e4411]:
+              - generic [ref=e4412]: New on 1mg ?Sign Up
+              - generic [ref=e4413]:
+                - generic [ref=e4414]:
+                  - text: By signing up, you agree to our
+                  - generic [ref=e4415]: Terms and Conditions&Privacy policy
+                - link "Need Help? Get in touch" [ref=e4416] [cursor=pointer]

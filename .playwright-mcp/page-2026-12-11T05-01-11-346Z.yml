@@ -1,0 +1,984 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link [ref=e1467] [cursor=pointer]:
+          - /url: /
+          - img "Tata 1mg logo" [ref=e1468]
+        - generic [ref=e8]:
+          - link "MEDICINES" [ref=e9] [cursor=pointer]:
+            - /url: /
+          - link "LAB TESTS" [ref=e11] [cursor=pointer]:
+            - /url: /labs/
+          - link "CONSULT DOCTORS" [ref=e13] [cursor=pointer]:
+            - /url: /online-doctor-consultation
+          - link "CANCER CARE" [ref=e15] [cursor=pointer]:
+            - /url: /cancer-care/home
+          - link "AYURVEDA" [ref=e17] [cursor=pointer]:
+            - /url: /ayurveda
+          - link "PARTNERSHIPS" [ref=e19] [cursor=pointer]:
+            - /url: /partnerships
+          - link "CORPORATES" [ref=e21] [cursor=pointer]:
+            - /url: /partnerships/corporate-wellness
+          - link "CARE PLAN SAVE MORE" [ref=e1469] [cursor=pointer]:
+            - /url: https://www.1mg.com/subscription-plan/myplan
+            - generic [ref=e24]: CARE PLAN
+            - generic [ref=e1470]: SAVE MORE
+      - generic [ref=e25]:
+        - generic [ref=e27]:
+          - link "Login" [ref=e28]
+          - generic [ref=e30]: "|"
+          - link "Signup" [ref=e31]
+        - link "Offers" [ref=e33] [cursor=pointer]:
+          - /url: /offers
+        - link [ref=e1471] [cursor=pointer]:
+          - /url: /cart
+          - img "cart icon" [ref=e1472]
+        - link "Need Help?" [ref=e36] [cursor=pointer]:
+          - /url: /help
+    - generic [ref=e39]:
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - img "Location Icon" [ref=e1473]
+          - generic [ref=e42]: Enter your city
+          - textbox "Enter your city" [ref=e44]: Gurgaon
+          - img "GPS icon" [ref=e1474]
+        - generic [ref=e45]:
+          - generic [ref=e46]: Search for Medicines and Health Products
+          - textbox "Search for Medicines and Health Products" [active] [ref=e47]: digital thermometer
+          - img "search icon" [ref=e1475] [cursor=pointer]
+          - generic [ref=e1572]:
+            - link "search icon Infrared Thermometers Category" [ref=e1573] [cursor=pointer]:
+              - /url: /categories/medical-devices/thermometers/infrared-thermometers-829
+              - generic [ref=e1574]:
+                - img "search icon" [ref=e1577]
+                - generic [ref=e1578]:
+                  - generic [ref=e1579]: Infrared Thermometers
+                  - generic [ref=e1581]: Category
+            - link "search icon Digital thermometer" [ref=e1582] [cursor=pointer]:
+              - /url: /search/all?filter=true&name=Digital%20thermometer
+              - generic [ref=e1583]:
+                - img "search icon" [ref=e1586]
+                - generic [ref=e1587]: Digital thermometer
+            - link "<b>Digital Thermometer</b> with One Touch Operation for Child and Adult | by Tata 1mg Digital Thermometer with One Touch Operation for Child and Adult | by Tata 1mg box of 1 unit" [ref=e1590] [cursor=pointer]:
+              - /url: /otc/digital-thermometer-with-one-touch-operation-for-child-and-adult-by-tata-1mg-otc842569
+              - generic [ref=e1591]:
+                - img "<b>Digital Thermometer</b> with One Touch Operation for Child and Adult | by Tata 1mg" [ref=e1593]
+                - generic [ref=e1594]:
+                  - generic [ref=e1595]: Digital Thermometer with One Touch Operation for Child and Adult | by Tata 1mg
+                  - generic [ref=e1597]: box of 1 unit
+            - link "<b>digital thermometer</b> digital thermometer Search in lab tests chevron-redirection" [ref=e1598] [cursor=pointer]:
+              - /url: /labs
+              - generic [ref=e1599]:
+                - img "<b>digital thermometer</b>" [ref=e1601]
+                - generic [ref=e1602]:
+                  - generic [ref=e1603]: digital thermometer
+                  - generic [ref=e1605]: Search in lab tests
+              - img "chevron-redirection" [ref=e1607]
+            - link "Assure <b>Digital Thermometer</b> Assure Digital Thermometer Ad box of 1 unit" [ref=e1608] [cursor=pointer]:
+              - /url: /otc/assure-digital-thermometer-otc1076496
+              - generic [ref=e1609]:
+                - img "Assure <b>Digital Thermometer</b>" [ref=e1611]
+                - generic [ref=e1612]:
+                  - generic [ref=e1613]:
+                    - generic [ref=e1614]: Assure Digital Thermometer
+                    - generic [ref=e1615]: Ad
+                  - generic [ref=e1619]: box of 1 unit
+            - link "Hicks O-01 Oval Thermometer Hicks O-01 Oval Thermometer packet of 1 unit" [ref=e1620] [cursor=pointer]:
+              - /url: /otc/hicks-o-01-oval-thermometer-otc498948
+              - generic [ref=e1621]:
+                - img "Hicks O-01 Oval Thermometer" [ref=e1623]
+                - generic [ref=e1624]:
+                  - generic [ref=e1625]: Hicks O-01 Oval Thermometer
+                  - generic [ref=e1627]: packet of 1 unit
+            - link "Dr Morepen MT 110 <b>DIgital Thermometer</b> Dr Morepen MT 110 DIgital Thermometer box of 1 unit" [ref=e1628] [cursor=pointer]:
+              - /url: /otc/dr-morepen-mt-110-digital-thermometer-otc843141
+              - generic [ref=e1629]:
+                - img "Dr Morepen MT 110 <b>DIgital Thermometer</b>" [ref=e1631]
+                - generic [ref=e1632]:
+                  - generic [ref=e1633]: Dr Morepen MT 110 DIgital Thermometer
+                  - generic [ref=e1635]: box of 1 unit
+            - link "Flexible Tip <b>Digital Thermometer</b> with One Touch Operation for Child and Adult | by Tata 1mg Flexible Tip Digital Thermometer with One Touch Operation for Child and Adult | by Tata 1mg box of 1 unit" [ref=e1636] [cursor=pointer]:
+              - /url: /otc/flexible-tip-digital-thermometer-with-one-touch-operation-for-child-and-adult-by-tata-1mg-otc900419
+              - generic [ref=e1637]:
+                - img "Flexible Tip <b>Digital Thermometer</b> with One Touch Operation for Child and Adult | by Tata 1mg" [ref=e1639]
+                - generic [ref=e1640]:
+                  - generic [ref=e1641]: Flexible Tip Digital Thermometer with One Touch Operation for Child and Adult | by Tata 1mg
+                  - generic [ref=e1643]: box of 1 unit
+            - link "Omron MC-246 Thermometer Omron MC-246 Thermometer packet of 1 unit" [ref=e1644] [cursor=pointer]:
+              - /url: /otc/omron-mc-246-thermometer-otc342998
+              - generic [ref=e1645]:
+                - img "Omron MC-246 Thermometer" [ref=e1647]
+                - generic [ref=e1648]:
+                  - generic [ref=e1649]: Omron MC-246 Thermometer
+                  - generic [ref=e1651]: packet of 1 unit
+            - link "Tata 1mg Contactless Infrared Thermometer Tata 1mg Contactless Infrared Thermometer box of 1 unit" [ref=e1652] [cursor=pointer]:
+              - /url: /otc/tata-1mg-contactless-infrared-thermometer-otc765518
+              - generic [ref=e1653]:
+                - img "Tata 1mg Contactless Infrared Thermometer" [ref=e1655]
+                - generic [ref=e1656]:
+                  - generic [ref=e1657]: Tata 1mg Contactless Infrared Thermometer
+                  - generic [ref=e1659]: box of 1 unit
+            - link "Assure <b>Digital Thermometer</b> Assure Digital Thermometer box of 1 unit" [ref=e1660] [cursor=pointer]:
+              - /url: /otc/assure-digital-thermometer-otc1076496
+              - generic [ref=e1661]:
+                - img "Assure <b>Digital Thermometer</b>" [ref=e1663]
+                - generic [ref=e1664]:
+                  - generic [ref=e1665]: Assure Digital Thermometer
+                  - generic [ref=e1667]: box of 1 unit
+            - link "Assure <b>Digital Thermometer</b> Assure Digital Thermometer combo pack of 2 units" [ref=e1668] [cursor=pointer]:
+              - /url: /otc/assure-digital-thermometer-otc1076498
+              - generic [ref=e1669]:
+                - img "Assure <b>Digital Thermometer</b>" [ref=e1671]
+                - generic [ref=e1672]:
+                  - generic [ref=e1673]: Assure Digital Thermometer
+                  - generic [ref=e1675]: combo pack of 2 units
+            - link "Carent DMT4326 Waterproof Premium Digital Flexible Thermometer Green Carent DMT4326 Waterproof Premium Digital Flexible Thermometer Green box of 1 unit" [ref=e1676] [cursor=pointer]:
+              - /url: /otc/carent-dmt4326-waterproof-premium-digital-flexible-thermometer-green-otc602489
+              - generic [ref=e1677]:
+                - img "Carent DMT4326 Waterproof Premium Digital Flexible Thermometer Green" [ref=e1679]
+                - generic [ref=e1680]:
+                  - generic [ref=e1681]: Carent DMT4326 Waterproof Premium Digital Flexible Thermometer Green
+                  - generic [ref=e1683]: box of 1 unit
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - img "quick order" [ref=e1476]
+          - generic [ref=e51]: QUICK BUY! Get up to 25% off on medicines*
+        - link [ref=e52] [cursor=pointer]:
+          - /url: /done-in-one/prescription-order
+          - button "Quick order" [ref=e53]
+    - list [ref=e57]:
+      - listitem [ref=e1477]:
+        - generic [ref=e1478]:
+          - link "Health Resource Center" [ref=e1479]
+          - img "chevron down" [ref=e1480]
+      - listitem [ref=e1481]:
+        - generic [ref=e1482]:
+          - link "Winter Care" [ref=e1483] [cursor=pointer]:
+            - /url: /categories/winter-care-4109
+          - img "chevron down" [ref=e1484]
+      - listitem [ref=e1485]:
+        - generic [ref=e1486]:
+          - link "Vitamins & Nutrition" [ref=e1487] [cursor=pointer]:
+            - /url: /categories/vitamins-nutrition-5
+          - img "chevron down" [ref=e1488]
+      - listitem [ref=e1489]:
+        - generic [ref=e1490]:
+          - link "Fitness & Health" [ref=e1491] [cursor=pointer]:
+            - /url: /categories/fitness-health-7
+          - img "chevron down" [ref=e1492]
+      - listitem [ref=e1493]:
+        - generic [ref=e1494]:
+          - link "Personal Care Products" [ref=e1495] [cursor=pointer]:
+            - /url: /categories/personal-care-products-18
+          - img "chevron down" [ref=e1496]
+      - listitem [ref=e1497]:
+        - generic [ref=e1498]:
+          - link "Healthcare Devices" [ref=e1499] [cursor=pointer]:
+            - /url: /categories/medical-devices-12
+          - img "chevron down" [ref=e1500]
+      - listitem [ref=e1501]:
+        - generic [ref=e1502]:
+          - link "Ayurveda" [ref=e1503] [cursor=pointer]:
+            - /url: /categories/ayurveda-45
+          - img "chevron down" [ref=e1504]
+      - listitem [ref=e1505]:
+        - generic [ref=e1506]:
+          - link "Homeopathy" [ref=e1507] [cursor=pointer]:
+            - /url: /categories/homeopathy-57
+          - img "chevron down" [ref=e1508]
+      - listitem [ref=e1509]:
+        - generic [ref=e1510]:
+          - link "Pet Care" [ref=e1511] [cursor=pointer]:
+            - /url: /categories/pet-care-612
+          - img "chevron down" [ref=e1512]
+  - main [ref=e68]:
+    - generic [ref=e69]:
+      - generic [ref=e1514]:
+        - button "cross" [ref=e1518] [cursor=pointer]:
+          - img "cross" [ref=e1519]
+        - iframe [ref=e1526] [cursor=pointer]:
+          - link [ref=f14e2] [cursor=pointer]:
+            - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsurywkw5koA9-n5Tfi1GYH_FoF-Jl6J1FC_b6Q8Uzqd7ATO_tPQ8jvg1Oazr7KuGvgFiqe8Vu2y140zYPlB2q1ts6ypuCzSo1OGicMq7AwMeOkyJkpTCCdLH8QtU33qo9GLssyAN8iZHT7LZev1pwmGM0GlfTzmgcUe5hFxWu4HK17pJmw79s4QiT2ofN4XfomKmvQm4lvAb_ccBwcP_gOEM75bJN6Xj0uuIL39HL74pobpqrcZoCKFgPHzwxU0RuyXYwjvo79-3RcIqTDQnIR8aUUNkSL_4PZH6rhnDEUBng-vZWLSF50aN6EoXMwLAg3rJDwEhVxN8Q5k9UgSpzetNX5-mO_c_KMNghX_9vz5dMb71Psqy6EcOaN7XUSKaIwBvlNsmUMBhsuSWysQ&sai=AMfl-YRuI7TDxV7h5Mn79ZhGgNKE9s_wjnwADzsNMrMb_uMv9XLrqwBjTKUoFaUUgmxcSIizVcx3glyK-HBB03zgNXtVujnFbYT-fIye88e2jj6lwjVHlj3i9Dqajtgjx7H6UuIWlgmg-3Fr5LU4bMApU3AmOhb3gTfSl0ZWh5_JucSIIJulfroThC9w1WbEU6XxkdSzQO0virtjc9vUo3_j1VCxNjiAbksbri826BjimGlIwnBZC_Kb0bIaTyp5DuXZuZivgZwnIAm3OlanZJ44ZejET3VjJYbgVaYfjBjHHmvLkED1SCsSe5J8hiOGqNBxppix_7pgGVJ__cAmcWBZF-iMRHq93PCSpMzgYCcOqN1WZCJbgukqO8s999Bq-T26OYwKQl3b79cd4z4&sig=Cg0ArKJSzDg9wk1cJJg4&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://www.1mg.com/categories/medical-devices/top-brands-in-healthcare-devices/dr-morepen-devices-1191
+            - img "Advertisement - dr-morepen-devices-1191" [ref=f14e3]
+        - button "Buy Now" [ref=e1532] [cursor=pointer]
+      - generic [ref=e70]:
+        - generic [ref=e72]:
+          - generic [ref=e74]:
+            - img "online sales banner" [ref=e77] [cursor=pointer]
+            - img "online sales banner" [ref=e80] [cursor=pointer]
+            - img "online sales banner" [ref=e83] [cursor=pointer]
+            - img "aa" [ref=e86] [cursor=pointer]
+            - img "aa" [ref=e89] [cursor=pointer]
+            - img "aa" [ref=e92] [cursor=pointer]
+            - img "online sales banner" [ref=e95] [cursor=pointer]
+            - img "aa" [ref=e98] [cursor=pointer]
+            - img "All" [ref=e101] [cursor=pointer]
+            - img "All" [ref=e104] [cursor=pointer]
+            - img "aa" [ref=e107] [cursor=pointer]
+          - generic [ref=e109]:
+            - generic [ref=e110]:
+              - button [ref=e1534] [cursor=pointer]:
+                - img "Previous" [ref=e1535]
+              - button [ref=e1536] [cursor=pointer]:
+                - img "Next" [ref=e1537]
+            - generic [ref=e113]:
+              - button "Go to slide 1" [ref=e114] [cursor=pointer]
+              - button "Go to slide 2" [ref=e115] [cursor=pointer]
+              - button "Go to slide 3" [ref=e116] [cursor=pointer]
+              - button "Go to slide 4" [ref=e117] [cursor=pointer]
+              - button "Go to slide 5" [ref=e118] [cursor=pointer]
+              - button "Go to slide 6" [ref=e119] [cursor=pointer]
+              - button "Go to slide 7" [ref=e120] [cursor=pointer]
+              - button "Go to slide 8" [ref=e121] [cursor=pointer]
+              - button "Go to slide 9" [ref=e122] [cursor=pointer]
+              - button "Go to slide 10" [ref=e123] [cursor=pointer]
+              - button "Go to slide 11" [ref=e124] [cursor=pointer]
+            - button [ref=e1538] [cursor=pointer]:
+              - img "Pause" [ref=e1539]
+        - link [ref=e127] [cursor=pointer]:
+          - /url: https://www.1mg.com/categories/featured/tata-1mg-healthcare-products/festive-essentials-4984
+          - img "aa" [ref=e128]
+      - 'heading "Tata 1mg: India''s Leading Online Pharmacy & Healthcare Platform" [level=1] [ref=e130]'
+      - generic [ref=e131]:
+        - link [ref=e1540] [cursor=pointer]:
+          - /url: https://www.1mg.com/subscription-plan/subscriptions?utm_source=cpsales&utm_medium=allcampaigns&utm_campaign=homepage_bottom_scroller&referer=mini_care_plan_home_page
+          - img "Join 1mg Care plan" [ref=e1541]
+        - generic [ref=e133]:
+          - generic [ref=e136]:
+            - heading "Popular categories" [level=2] [ref=e140]
+            - generic [ref=e143]:
+              - link "Pollution Essentials" [ref=e146] [cursor=pointer]:
+                - /url: /categories/featured/pollution-essentials-3419
+              - link "Vitamins & Supplements" [ref=e151] [cursor=pointer]:
+                - /url: /categories/vitamins-nutrition-5
+              - link "Homeopathy" [ref=e156] [cursor=pointer]:
+                - /url: /categories/homeopathy-57
+              - link "Protein Supplements" [ref=e161] [cursor=pointer]:
+                - /url: /categories/fitness-health-7
+              - link "Monitoring Devices" [ref=e166] [cursor=pointer]:
+                - /url: /categories/medical-devices-12
+              - link "Sexual Wellness" [ref=e171] [cursor=pointer]:
+                - /url: /categories/sexual-wellness-22
+              - link "Ayurvedic Wellness" [ref=e176] [cursor=pointer]:
+                - /url: /categories/ayurveda-45
+              - link "Pet Care" [ref=e181] [cursor=pointer]:
+                - /url: /categories/pet-care-612
+              - link "Food & Nutrition" [ref=e186] [cursor=pointer]:
+                - /url: /categories/food-beverages-6
+              - link "Skin Care" [ref=e191] [cursor=pointer]:
+                - /url: /categories/skin-care-19
+              - link "Men Care" [ref=e196] [cursor=pointer]:
+                - /url: /categories/personal-care-products/men-care-654
+              - link "Women Care" [ref=e201] [cursor=pointer]:
+                - /url: /categories/personal-care-products/women-care-23
+              - link "Elderly Care" [ref=e206] [cursor=pointer]:
+                - /url: /categories/elderly-care-21
+              - link "Pain Relief" [ref=e211] [cursor=pointer]:
+                - /url: /categories/pain-relief-32
+              - link "Supports & Braces" [ref=e216] [cursor=pointer]:
+                - /url: /categories/supports-braces-15
+              - link "Gut Care" [ref=e221] [cursor=pointer]:
+                - /url: /categories/stomach-care/gut-care-4257
+              - link "Diabetes" [ref=e226] [cursor=pointer]:
+                - /url: /categories/diabetes-1
+              - link "Hair Care" [ref=e231] [cursor=pointer]:
+                - /url: /categories/hair-care-20
+              - link "Cardiac Care" [ref=e236] [cursor=pointer]:
+                - /url: /categories/heart-care-35
+              - link "Cold, Cough & Fever" [ref=e241] [cursor=pointer]:
+                - /url: /categories/cold-cough-fever-37
+              - link "First Aid" [ref=e246] [cursor=pointer]:
+                - /url: /categories/first-aid-36
+              - link "Mental Wellness" [ref=e251] [cursor=pointer]:
+                - /url: /categories/health-conditions/mind-care-42
+              - link "Baby Care" [ref=e256] [cursor=pointer]:
+                - /url: /categories/baby-care-24
+              - link "Respiratory Care" [ref=e261] [cursor=pointer]:
+                - /url: /categories/exclusive/respiratory-care-14
+          - generic [ref=e266]:
+            - heading "Shop by health concerns" [level=2] [ref=e270]
+            - generic [ref=e273]:
+              - link "Diabetes" [ref=e276] [cursor=pointer]:
+                - /url: /categories/diabetes-1
+              - link "Heart Care" [ref=e281] [cursor=pointer]:
+                - /url: /categories/heart-care-35
+              - link "Stomach Care" [ref=e286] [cursor=pointer]:
+                - /url: /categories/stomach-care-30
+              - link "Liver Care" [ref=e291] [cursor=pointer]:
+                - /url: /categories/health-conditions/liver-care-39
+              - link "Bone, Joint & Muscle Care" [ref=e296] [cursor=pointer]:
+                - /url: /categories/health-conditions/bone-joint-muscle-care-34
+              - link "Kidney Care" [ref=e301] [cursor=pointer]:
+                - /url: /categories/health-conditions/kidney-care-40
+              - link "Derma Care" [ref=e306] [cursor=pointer]:
+                - /url: /categories/health-conditions/derma-care-1183
+              - link "Respiratory Care" [ref=e311] [cursor=pointer]:
+                - /url: /categories/exclusive/respiratory-care-14
+              - link "Eye Care" [ref=e316] [cursor=pointer]:
+                - /url: /categories/health-conditions/eye-care-31
+          - generic [ref=e321]:
+            - generic [ref=e322]:
+              - heading "Full body health checkups" [level=2] [ref=e324]
+              - link [ref=e326] [cursor=pointer]:
+                - /url: labs/packages?utm_source=1mg&utm_medium=labshomewidget&utm_campaign=labsgrowth
+                - button "See all" [ref=e327]:
+                  - img "Icon" [ref=e329]
+            - generic [ref=e332]:
+              - link "Comprehensive Gold Full Body Checkup Tata 1mg Labs Tata 1mg Labs Safe SAFE ₹2499 ₹4998 50% off" [ref=e1542] [cursor=pointer]:
+                - /url: /labs/test/Comprehensive-Gold-Full-Body-Checkup-with-Smart-Report-2763
+                - generic [ref=e336]:
+                  - generic [ref=e337]: Comprehensive Gold Full Body Checkup
+                  - generic [ref=e340]:
+                    - generic [ref=e341]:
+                      - img "Tata 1mg Labs" [ref=e1543]
+                      - generic [ref=e342]: Tata 1mg Labs
+                    - generic [ref=e345]:
+                      - img "Safe" [ref=e1544]
+                      - generic [ref=e346]: SAFE
+                  - generic [ref=e348]:
+                    - generic [ref=e349]: ₹2499
+                    - generic [ref=e350]: ₹4998
+                    - generic [ref=e351]: 50% off
+              - link "Good Health Silver Package Tata 1mg Labs Tata 1mg Labs Safe SAFE ₹749 ₹1498 50% off" [ref=e1545] [cursor=pointer]:
+                - /url: /labs/test/Good-Health-Silver-Package-with-Smart-Report-33027
+                - generic [ref=e358]:
+                  - generic [ref=e359]: Good Health Silver Package
+                  - generic [ref=e362]:
+                    - generic [ref=e363]:
+                      - img "Tata 1mg Labs" [ref=e1546]
+                      - generic [ref=e364]: Tata 1mg Labs
+                    - generic [ref=e367]:
+                      - img "Safe" [ref=e1547]
+                      - generic [ref=e368]: SAFE
+                  - generic [ref=e370]:
+                    - generic [ref=e371]: ₹749
+                    - generic [ref=e372]: ₹1498
+                    - generic [ref=e373]: 50% off
+              - link "Comprehensive Silver Full Body Checkup Tata 1mg Labs Tata 1mg Labs Safe SAFE ₹1999 ₹3998 50% off" [ref=e1548] [cursor=pointer]:
+                - /url: /labs/test/Comprehensive-Silver-Full-Body-Checkup-with-Smart-Report-34938
+                - generic [ref=e380]:
+                  - generic [ref=e381]: Comprehensive Silver Full Body Checkup
+                  - generic [ref=e384]:
+                    - generic [ref=e385]:
+                      - img "Tata 1mg Labs" [ref=e1549]
+                      - generic [ref=e386]: Tata 1mg Labs
+                    - generic [ref=e389]:
+                      - img "Safe" [ref=e1550]
+                      - generic [ref=e390]: SAFE
+                  - generic [ref=e392]:
+                    - generic [ref=e393]: ₹1999
+                    - generic [ref=e394]: ₹3998
+                    - generic [ref=e395]: 50% off
+              - link "Comprehensive Platinum Full Body Checkup Tata 1mg Labs Tata 1mg Labs Safe SAFE ₹3999 ₹7998 50% off" [ref=e1551] [cursor=pointer]:
+                - /url: /labs/test/Comprehensive-Platinum-Full-Body-Checkup-with-Smart-Report-34952
+                - generic [ref=e402]:
+                  - generic [ref=e403]: Comprehensive Platinum Full Body Checkup
+                  - generic [ref=e406]:
+                    - generic [ref=e407]:
+                      - img "Tata 1mg Labs" [ref=e1552]
+                      - generic [ref=e408]: Tata 1mg Labs
+                    - generic [ref=e411]:
+                      - img "Safe" [ref=e1553]
+                      - generic [ref=e412]: SAFE
+                  - generic [ref=e414]:
+                    - generic [ref=e415]: ₹3999
+                    - generic [ref=e416]: ₹7998
+                    - generic [ref=e417]: 50% off
+              - link "Good Health Platinum Package Tata 1mg Labs SAFE ₹1499 ₹2998 50% off" [ref=e423] [cursor=pointer]:
+                - /url: /labs/test/Good-Health-Platinum-Package-with-Smart-Report-34937
+                - generic [ref=e424]:
+                  - generic [ref=e425]: Good Health Platinum Package
+                  - generic [ref=e428]:
+                    - generic [ref=e429]: Tata 1mg Labs
+                    - generic [ref=e432]: SAFE
+                  - generic [ref=e436]:
+                    - generic [ref=e437]: ₹1499
+                    - generic [ref=e438]: ₹2998
+                    - generic [ref=e439]: 50% off
+              - link "Good Health Gold Package Tata 1mg Labs SAFE ₹999 ₹1998 50% off" [ref=e445] [cursor=pointer]:
+                - /url: /labs/test/Good-Health-Gold-Package-with-Smart-Report-33028
+                - generic [ref=e446]:
+                  - generic [ref=e447]: Good Health Gold Package
+                  - generic [ref=e450]:
+                    - generic [ref=e451]: Tata 1mg Labs
+                    - generic [ref=e454]: SAFE
+                  - generic [ref=e458]:
+                    - generic [ref=e459]: ₹999
+                    - generic [ref=e460]: ₹1998
+                    - generic [ref=e461]: 50% off
+          - generic [ref=e467]:
+            - generic [ref=e468]:
+              - heading "Featured brands" [level=2] [ref=e471]
+              - link [ref=e473] [cursor=pointer]:
+                - /url: /categories/featured-128
+                - button "See all" [ref=e474]:
+                  - img "Icon" [ref=e476]
+            - generic [ref=e479]:
+              - link [ref=e482] [cursor=pointer]:
+                - /url: /categories/ayurveda/best-selling-brands/himalaya-67
+              - link [ref=e486] [cursor=pointer]:
+                - /url: /categories/featured/top-brands/minimalist-998
+              - link [ref=e490] [cursor=pointer]:
+                - /url: /categories/featured/top-brands/goodcare-4608
+              - link [ref=e494] [cursor=pointer]:
+                - /url: /categories/vitamin-supplements/healthkart-281
+              - link [ref=e498] [cursor=pointer]:
+                - /url: /categories/pain-relief/moov-794
+              - link [ref=e502] [cursor=pointer]:
+                - /url: /categories/featured/neutraceutical/wellbeing-nutrition-1014
+              - link [ref=e506] [cursor=pointer]:
+                - /url: /categories/personal-care-products/mamaearth-491
+              - link [ref=e510] [cursor=pointer]:
+                - /url: /categories/featured/1mg-health-products/tejasya-1407
+              - link [ref=e514] [cursor=pointer]:
+                - /url: /categories/featured/tata-1mg-healthcare-products-664
+          - generic [ref=e518]:
+            - heading "Personal care" [level=2] [ref=e522]
+            - generic [ref=e525]:
+              - link [ref=e528] [cursor=pointer]:
+                - /url: /categories/skin-care-19
+              - link [ref=e532] [cursor=pointer]:
+                - /url: /categories/hair-care-20
+              - link [ref=e536] [cursor=pointer]:
+                - /url: /categories/sexual-wellness-22
+              - link [ref=e540] [cursor=pointer]:
+                - /url: /categories/personal-care-products/oral-care-26
+              - link [ref=e544] [cursor=pointer]:
+                - /url: /categories/elderly-care-21
+              - link [ref=e548] [cursor=pointer]:
+                - /url: /categories/baby-care-24
+              - link [ref=e552] [cursor=pointer]:
+                - /url: /categories/personal-care-products/women-care-23
+              - link [ref=e556] [cursor=pointer]:
+                - /url: /categories/personal-care-products/men-care/men-grooming-727
+              - link [ref=e560] [cursor=pointer]:
+                - /url: /categories/pet-care-612
+          - generic [ref=e564]:
+            - generic [ref=e565]:
+              - heading "Pathology Tests | Up to 70% off" [level=2] [ref=e567]
+              - link [ref=e569] [cursor=pointer]:
+                - /url: /labs?utm_source=1mg&utm_medium=widget_pathology&utm_campaign=crosssell
+                - button "See all" [ref=e570]:
+                  - img "Icon" [ref=e572]
+            - generic [ref=e575]:
+              - link "Lipid Profile Contains 8 tests Tata 1mg Labs SAFE ₹439" [ref=e578] [cursor=pointer]:
+                - /url: /labs/test/Lipid-Profile-1909
+                - generic [ref=e579]:
+                  - generic [ref=e581]:
+                    - generic [ref=e582]: Lipid Profile
+                    - generic [ref=e583]: Contains 8 tests
+                  - generic [ref=e584]:
+                    - generic [ref=e585]: Tata 1mg Labs
+                    - generic [ref=e588]: SAFE
+                  - generic [ref=e591]: ₹439
+              - link "CBC (Complete Blood Count) Contains 21 tests Tata 1mg Labs SAFE ₹349 ₹389 10% off" [ref=e596] [cursor=pointer]:
+                - /url: /labs/test/CBC-(Complete-Blood-Count)-1717
+                - generic [ref=e597]:
+                  - generic [ref=e599]:
+                    - generic [ref=e600]: CBC (Complete Blood Count)
+                    - generic [ref=e601]: Contains 21 tests
+                  - generic [ref=e602]:
+                    - generic [ref=e603]: Tata 1mg Labs
+                    - generic [ref=e606]: SAFE
+                  - generic [ref=e610]:
+                    - generic [ref=e611]: ₹349
+                    - generic [ref=e612]: ₹389
+                    - generic [ref=e613]: 10% off
+              - link "Thyroid Profile Total (T3, T4 & TSH) Contains 3 tests Tata 1mg Labs SAFE ₹539 ₹609 11% off" [ref=e619] [cursor=pointer]:
+                - /url: /labs/test/Thyroid-Profile-Total-(T3,-T4-and-TSH)-2571
+                - generic [ref=e620]:
+                  - generic [ref=e622]:
+                    - generic [ref=e623]: Thyroid Profile Total (T3, T4 & TSH)
+                    - generic [ref=e624]: Contains 3 tests
+                  - generic [ref=e625]:
+                    - generic [ref=e626]: Tata 1mg Labs
+                    - generic [ref=e629]: SAFE
+                  - generic [ref=e633]:
+                    - generic [ref=e634]: ₹539
+                    - generic [ref=e635]: ₹609
+                    - generic [ref=e636]: 11% off
+              - link "Lipid Profile, Non Fasting Contains 8 tests Tata 1mg Labs SAFE ₹399 ₹699 43% off" [ref=e642] [cursor=pointer]:
+                - /url: /labs/test/Lipid-Profile,-Non-Fasting-35176
+                - generic [ref=e643]:
+                  - generic [ref=e645]:
+                    - generic [ref=e646]: Lipid Profile, Non Fasting
+                    - generic [ref=e647]: Contains 8 tests
+                  - generic [ref=e648]:
+                    - generic [ref=e649]: Tata 1mg Labs
+                    - generic [ref=e652]: SAFE
+                  - generic [ref=e656]:
+                    - generic [ref=e657]: ₹399
+                    - generic [ref=e658]: ₹699
+                    - generic [ref=e659]: 43% off
+              - link "Coronavirus Covid-19 Test- RT-PCR (COVID- RT PCR ) Contains 1 test Tata 1mg Labs SAFE ₹500" [ref=e665] [cursor=pointer]:
+                - /url: /labs/test/Coronavirus-Covid--19-test--RT-PCR-33462
+                - generic [ref=e666]:
+                  - generic [ref=e668]:
+                    - generic [ref=e669]:
+                      - text: Coronavirus Covid-19 Test- RT-PCR
+                      - generic [ref=e670]: (COVID- RT PCR )
+                    - generic [ref=e671]: Contains 1 test
+                  - generic [ref=e672]:
+                    - generic [ref=e673]: Tata 1mg Labs
+                    - generic [ref=e676]: SAFE
+                  - generic [ref=e679]: ₹500
+              - link "LFT (Liver Function Test) Contains 11 tests Tata 1mg Labs SAFE ₹439 ₹779 44% off" [ref=e684] [cursor=pointer]:
+                - /url: /labs/test/LFT-(Liver-Function-Test)-2562
+                - generic [ref=e685]:
+                  - generic [ref=e687]:
+                    - generic [ref=e688]: LFT (Liver Function Test)
+                    - generic [ref=e689]: Contains 11 tests
+                  - generic [ref=e690]:
+                    - generic [ref=e691]: Tata 1mg Labs
+                    - generic [ref=e694]: SAFE
+                  - generic [ref=e698]:
+                    - generic [ref=e699]: ₹439
+                    - generic [ref=e700]: ₹779
+                    - generic [ref=e701]: 44% off
+              - link "KFT with Electrolytes (Kidney Function Test with Electrolytes) Contains 8 tests Tata 1mg Labs SAFE ₹439 ₹939 53% off" [ref=e707] [cursor=pointer]:
+                - /url: /labs/test/KFT-with-Electrolytes-(Kidney-Function-Test-with-Electrolytes)-32826
+                - generic [ref=e708]:
+                  - generic [ref=e710]:
+                    - generic [ref=e711]: KFT with Electrolytes (Kidney Function Test with Electrolytes)
+                    - generic [ref=e712]: Contains 8 tests
+                  - generic [ref=e713]:
+                    - generic [ref=e714]: Tata 1mg Labs
+                    - generic [ref=e717]: SAFE
+                  - generic [ref=e721]:
+                    - generic [ref=e722]: ₹439
+                    - generic [ref=e723]: ₹939
+                    - generic [ref=e724]: 53% off
+              - link "Vitamin B12 (Vit B12) Contains 1 test Tata 1mg Labs SAFE ₹749 ₹1319 43% off" [ref=e730] [cursor=pointer]:
+                - /url: /labs/test/Vitamin-B12-1388
+                - generic [ref=e731]:
+                  - generic [ref=e733]:
+                    - generic [ref=e734]:
+                      - text: Vitamin B12
+                      - generic [ref=e735]: (Vit B12)
+                    - generic [ref=e736]: Contains 1 test
+                  - generic [ref=e737]:
+                    - generic [ref=e738]: Tata 1mg Labs
+                    - generic [ref=e741]: SAFE
+                  - generic [ref=e745]:
+                    - generic [ref=e746]: ₹749
+                    - generic [ref=e747]: ₹1319
+                    - generic [ref=e748]: 43% off
+          - generic [ref=e754]:
+            - generic [ref=e755]:
+              - heading "Super saving deals" [level=2] [ref=e758]
+              - link [ref=e760] [cursor=pointer]:
+                - /url: /categories/featured/top-discounts/super-saving-deals-1512
+                - button "See all" [ref=e761]:
+                  - img "Icon" [ref=e763]
+            - generic [ref=e766]:
+              - 'link "Unienzyme Digestive Enzymes for Indigestion, Acidity, Gastric, Bloat Liquid Pineapple Unienzyme Digestive Enzymes for Indigestion, Acidity, Gastric, Bloat Liquid Pineapple bottle of 200 ml Liquid 4.3 (108) Get by Today Discounted Price: ₹114 Original Price: ₹159 Discount Percentage: 28% off" [ref=e769] [cursor=pointer]':
+                - /url: /otc/unienzyme-digestive-enzymes-for-indigestion-acidity-gastric-bloat-liquid-pineapple-otc73326
+                - generic [ref=e771]:
+                  - generic [ref=e772]:
+                    - img "Unienzyme Digestive Enzymes for Indigestion, Acidity, Gastric, Bloat Liquid Pineapple"
+                  - generic [ref=e773]:
+                    - generic [ref=e774]: Unienzyme Digestive Enzymes for Indigestion, Acidity, Gastric, Bloat Liquid Pineapple
+                    - generic [ref=e775]: bottle of 200 ml Liquid
+                    - generic [ref=e777]:
+                      - generic [ref=e800]: "4.3"
+                      - generic [ref=e801]: (108)
+                    - generic [ref=e803]:
+                      - text: Get by
+                      - generic [ref=e1554]: Today
+                    - generic [ref=e806]:
+                      - generic [ref=e807]:
+                        - generic [ref=e808]: "Discounted Price:"
+                        - text: ₹114
+                      - generic [ref=e809]:
+                        - generic [ref=e810]: "Original Price:"
+                        - text: ₹159
+                      - generic [ref=e811]:
+                        - generic [ref=e812]: "Discount Percentage:"
+                        - text: 28% off
+              - 'link "Clocip Anti-Fungal Dusting Powder | For Skin Infections, Itching, Rashes Clocip Anti-Fungal Dusting Powder | For Skin Infections, Itching, Rashes bottle of 100 gm Dusting Powder Get by 5pm, Today Discounted Price: ₹98.4 Original Price: ₹131.25 Discount Percentage: 25% off" [ref=e815] [cursor=pointer]':
+                - /url: /drugs/clocip-anti-fungal-dusting-powder-for-skin-infections-itching-rashes-204487
+                - generic [ref=e817]:
+                  - generic [ref=e818]:
+                    - img "Clocip Anti-Fungal Dusting Powder | For Skin Infections, Itching, Rashes"
+                  - generic [ref=e819]:
+                    - generic [ref=e820]: Clocip Anti-Fungal Dusting Powder | For Skin Infections, Itching, Rashes
+                    - generic [ref=e821]: bottle of 100 gm Dusting Powder
+                    - generic [ref=e823]:
+                      - text: Get by
+                      - generic [ref=e1555]: 5pm, Today
+                    - generic [ref=e826]:
+                      - generic [ref=e827]:
+                        - generic [ref=e828]: "Discounted Price:"
+                        - text: ₹98.4
+                      - generic [ref=e829]:
+                        - generic [ref=e830]: "Original Price:"
+                        - text: ₹131.25
+                      - generic [ref=e831]:
+                        - generic [ref=e832]: "Discount Percentage:"
+                        - text: 25% off
+              - 'link "Cofsils Gargle Cofsils Gargle bottle of 100 ml Gargle 4.4 (227) Get by 5pm, Today Discounted Price: ₹76.5 Original Price: ₹159.37 Discount Percentage: 52% off" [ref=e835] [cursor=pointer]':
+                - /url: /otc/cofsils-gargle-otc564616
+                - generic [ref=e837]:
+                  - generic [ref=e838]:
+                    - img "Cofsils Gargle"
+                  - generic [ref=e839]:
+                    - generic [ref=e840]: Cofsils Gargle
+                    - generic [ref=e841]: bottle of 100 ml Gargle
+                    - generic [ref=e843]:
+                      - generic [ref=e866]: "4.4"
+                      - generic [ref=e867]: (227)
+                    - generic [ref=e869]:
+                      - text: Get by
+                      - generic [ref=e1556]: 5pm, Today
+                    - generic [ref=e872]:
+                      - generic [ref=e873]:
+                        - generic [ref=e874]: "Discounted Price:"
+                        - text: ₹76.5
+                      - generic [ref=e875]:
+                        - generic [ref=e876]: "Original Price:"
+                        - text: ₹159.37
+                      - generic [ref=e877]:
+                        - generic [ref=e878]: "Discount Percentage:"
+                        - text: 52% off
+              - 'link "Eloway Aloe Vera Moisturizing Gel Eloway Aloe Vera Moisturizing Gel box of 100 gm Gel 4.5 (6) Get by Tomorrow Discounted Price: ₹96 Original Price: ₹150 Discount Percentage: 36% off" [ref=e881] [cursor=pointer]':
+                - /url: /otc/eloway-aloe-vera-moisturizing-gel-otc704633
+                - generic [ref=e883]:
+                  - generic [ref=e884]:
+                    - img "Eloway Aloe Vera Moisturizing Gel"
+                  - generic [ref=e885]:
+                    - generic [ref=e886]: Eloway Aloe Vera Moisturizing Gel
+                    - generic [ref=e887]: box of 100 gm Gel
+                    - generic [ref=e889]:
+                      - generic [ref=e912]: "4.5"
+                      - generic [ref=e913]: (6)
+                    - generic [ref=e915]:
+                      - text: Get by
+                      - generic [ref=e1557]: Tomorrow
+                    - generic [ref=e918]:
+                      - generic [ref=e919]:
+                        - generic [ref=e920]: "Discounted Price:"
+                        - text: ₹96
+                      - generic [ref=e921]:
+                        - generic [ref=e922]: "Original Price:"
+                        - text: ₹150
+                      - generic [ref=e923]:
+                        - generic [ref=e924]: "Discount Percentage:"
+                        - text: 36% off
+              - 'link "Easylax L Oral Solution Lemon Sugar Free Easylax L Oral Solution Lemon Sugar Free bottle of 200 ml Oral Solution Get by 5pm, Today Discounted Price: ₹251 Original Price: ₹264.6 Discount Percentage: 5% off" [ref=e927] [cursor=pointer]':
+                - /url: /drugs/easylax-l-oral-solution-lemon-sugar-free-750077
+                - generic [ref=e929]:
+                  - generic [ref=e930]:
+                    - img "Easylax L Oral Solution Lemon Sugar Free"
+                  - generic [ref=e931]:
+                    - generic [ref=e932]: Easylax L Oral Solution Lemon Sugar Free
+                    - generic [ref=e933]: bottle of 200 ml Oral Solution
+                    - generic [ref=e935]:
+                      - text: Get by
+                      - generic [ref=e1558]: 5pm, Today
+                    - generic [ref=e938]:
+                      - generic [ref=e939]:
+                        - generic [ref=e940]: "Discounted Price:"
+                        - text: ₹251
+                      - generic [ref=e941]:
+                        - generic [ref=e942]: "Original Price:"
+                        - text: ₹264.6
+                      - generic [ref=e943]:
+                        - generic [ref=e944]: "Discount Percentage:"
+                        - text: 5% off
+              - 'link "Omnigel Pain Relief from Sprain, Injury, Back Pain, Muscle Pain, Body Pain, Knee Pain, Joint Pain Omnigel Pain Relief from Sprain, Injury, Back Pain, Muscle Pain, Body Pain, Knee Pain, Joint Pain tube of 100 gm Gel 4.5 (3685) Get by 5pm, Today Discounted Price: ₹203 Original Price: ₹294.93 Discount Percentage: 31% off" [ref=e947] [cursor=pointer]':
+                - /url: /otc/omnigel-pain-relief-from-sprain-injury-back-pain-muscle-pain-body-pain-knee-pain-joint-pain-otc855479
+                - generic [ref=e949]:
+                  - generic [ref=e950]:
+                    - img "Omnigel Pain Relief from Sprain, Injury, Back Pain, Muscle Pain, Body Pain, Knee Pain, Joint Pain"
+                  - generic [ref=e951]:
+                    - generic [ref=e952]: Omnigel Pain Relief from Sprain, Injury, Back Pain, Muscle Pain, Body Pain, Knee Pain, Joint Pain
+                    - generic [ref=e953]: tube of 100 gm Gel
+                    - generic [ref=e955]:
+                      - generic [ref=e978]: "4.5"
+                      - generic [ref=e979]: (3685)
+                    - generic [ref=e981]:
+                      - text: Get by
+                      - generic [ref=e1559]: 5pm, Today
+                    - generic [ref=e984]:
+                      - generic [ref=e985]:
+                        - generic [ref=e986]: "Discounted Price:"
+                        - text: ₹203
+                      - generic [ref=e987]:
+                        - generic [ref=e988]: "Original Price:"
+                        - text: ₹294.93
+                      - generic [ref=e989]:
+                        - generic [ref=e990]: "Discount Percentage:"
+                        - text: 31% off
+              - 'link "Combo Pack of Tata 1mg Hot Water Bag & Tata 1mg Pain Relief Gel (75gm) Combo Pack of Tata 1mg Hot Water Bag & Tata 1mg Pain Relief Gel (75gm) combo pack of 2 Packs 4.3 (1183) Discounted Price: ₹538 Original Price: ₹675 Discount Percentage: 20% off" [ref=e993] [cursor=pointer]':
+                - /url: /otc/combo-pack-of-tata-1mg-hot-water-bag-tata-1mg-pain-relief-gel-75gm-otc834752
+                - generic [ref=e995]:
+                  - generic [ref=e996]:
+                    - img "Combo Pack of Tata 1mg Hot Water Bag & Tata 1mg Pain Relief Gel (75gm)"
+                  - generic [ref=e997]:
+                    - generic [ref=e998]: Combo Pack of Tata 1mg Hot Water Bag & Tata 1mg Pain Relief Gel (75gm)
+                    - generic [ref=e999]: combo pack of 2 Packs
+                    - generic [ref=e1001]:
+                      - generic [ref=e1024]: "4.3"
+                      - generic [ref=e1025]: (1183)
+                    - generic [ref=e1027]:
+                      - generic [ref=e1028]:
+                        - generic [ref=e1029]: "Discounted Price:"
+                        - text: ₹538
+                      - generic [ref=e1030]:
+                        - generic [ref=e1031]: "Original Price:"
+                        - text: ₹675
+                      - generic [ref=e1032]:
+                        - generic [ref=e1033]: "Discount Percentage:"
+                        - text: 20% off
+              - 'link "Combo Pack of Tata 1mg Pain Relief Spray (100gm) & Tata 1mg Calcium 500mg & Vitamin D3 250IU Tablet (15) Combo Pack of Tata 1mg Pain Relief Spray (100gm) & Tata 1mg Calcium 500mg & Vitamin D3 250IU Tablet (15) combo pack of 2 Packs 4.3 (1291) Discounted Price: ₹248 Original Price: ₹354 Discount Percentage: 30% off" [ref=e1036] [cursor=pointer]':
+                - /url: /otc/combo-pack-of-tata-1mg-pain-relief-spray-100gm-tata-1mg-calcium-500mg-vitamin-d3-250iu-tablet-15-otc883221
+                - generic [ref=e1038]:
+                  - generic [ref=e1039]:
+                    - img "Combo Pack of Tata 1mg Pain Relief Spray (100gm) & Tata 1mg Calcium 500mg & Vitamin D3 250IU Tablet (15)"
+                  - generic [ref=e1040]:
+                    - generic [ref=e1041]: Combo Pack of Tata 1mg Pain Relief Spray (100gm) & Tata 1mg Calcium 500mg & Vitamin D3 250IU Tablet (15)
+                    - generic [ref=e1042]: combo pack of 2 Packs
+                    - generic [ref=e1044]:
+                      - generic [ref=e1067]: "4.3"
+                      - generic [ref=e1068]: (1291)
+                    - generic [ref=e1070]:
+                      - generic [ref=e1071]:
+                        - generic [ref=e1072]: "Discounted Price:"
+                        - text: ₹248
+                      - generic [ref=e1073]:
+                        - generic [ref=e1074]: "Original Price:"
+                        - text: ₹354
+                      - generic [ref=e1075]:
+                        - generic [ref=e1076]: "Discount Percentage:"
+                        - text: 30% off
+              - 'link "Pain Relief Gel for Lower Back Pain, Joint Pain, Neck Pain & Sprain | by Tata 1mg Pain Relief Gel for Lower Back Pain, Joint Pain, Neck Pain & Sprain | by Tata 1mg tube of 75 gm Gel 4.4 (612) Get by Today Discounted Price: ₹173 Original Price: ₹225 Discount Percentage: 23% off" [ref=e1079] [cursor=pointer]':
+                - /url: /otc/pain-relief-gel-for-lower-back-pain-joint-pain-neck-pain-sprain-by-tata-1mg-otc805271
+                - generic [ref=e1081]:
+                  - generic [ref=e1082]:
+                    - img "Pain Relief Gel for Lower Back Pain, Joint Pain, Neck Pain & Sprain | by Tata 1mg"
+                  - generic [ref=e1083]:
+                    - generic [ref=e1084]: Pain Relief Gel for Lower Back Pain, Joint Pain, Neck Pain & Sprain | by Tata 1mg
+                    - generic [ref=e1085]: tube of 75 gm Gel
+                    - generic [ref=e1087]:
+                      - generic [ref=e1110]: "4.4"
+                      - generic [ref=e1111]: (612)
+                    - generic [ref=e1113]:
+                      - text: Get by
+                      - generic [ref=e1560]: Today
+                    - generic [ref=e1116]:
+                      - generic [ref=e1117]:
+                        - generic [ref=e1118]: "Discounted Price:"
+                        - text: ₹173
+                      - generic [ref=e1119]:
+                        - generic [ref=e1120]: "Original Price:"
+                        - text: ₹225
+                      - generic [ref=e1121]:
+                        - generic [ref=e1122]: "Discount Percentage:"
+                        - text: 23% off
+              - 'link "Gemsoline Soft Gelatin Capsule from Medley for Bone, Joint and Muscle Care Gemsoline Soft Gelatin Capsule from Medley for Bone, Joint and Muscle Care strip of 15 soft gelatin capsules Get by 5pm, Today Discounted Price: ₹156 Original Price: ₹251.25 Discount Percentage: 38% off" [ref=e1125] [cursor=pointer]':
+                - /url: /drugs/gemsoline-soft-gelatin-capsule-from-medley-for-bone-joint-and-muscle-care-117678
+                - generic [ref=e1127]:
+                  - generic [ref=e1128]:
+                    - img "Gemsoline Soft Gelatin Capsule from Medley for Bone, Joint and Muscle Care"
+                  - generic [ref=e1129]:
+                    - generic [ref=e1130]: Gemsoline Soft Gelatin Capsule from Medley for Bone, Joint and Muscle Care
+                    - generic [ref=e1131]: strip of 15 soft gelatin capsules
+                    - generic [ref=e1133]:
+                      - text: Get by
+                      - generic [ref=e1561]: 5pm, Today
+                    - generic [ref=e1136]:
+                      - generic [ref=e1137]:
+                        - generic [ref=e1138]: "Discounted Price:"
+                        - text: ₹156
+                      - generic [ref=e1139]:
+                        - generic [ref=e1140]: "Original Price:"
+                        - text: ₹251.25
+                      - generic [ref=e1141]:
+                        - generic [ref=e1142]: "Discount Percentage:"
+                        - text: 38% off
+              - 'link "Combo Pack of Tata 1mg Pain Relief Spray (100gm) & Tata 1mg Medicated First Aid Dressing - Washproof, Bandages (20) Combo Pack of Tata 1mg Pain Relief Spray (100gm) & Tata 1mg Medicated First Aid Dressing - Washproof, Bandages (20) combo pack of 2 Packs 4.3 (3410) Discounted Price: ₹214 Original Price: ₹332 Discount Percentage: 36% off" [ref=e1145] [cursor=pointer]':
+                - /url: /otc/combo-pack-of-tata-1mg-pain-relief-spray-100gm-tata-1mg-medicated-first-aid-dressing-washproof-bandages-20-otc857624
+                - generic [ref=e1147]:
+                  - generic [ref=e1148]:
+                    - img "Combo Pack of Tata 1mg Pain Relief Spray (100gm) & Tata 1mg Medicated First Aid Dressing - Washproof, Bandages (20)"
+                  - generic [ref=e1149]:
+                    - generic [ref=e1150]: Combo Pack of Tata 1mg Pain Relief Spray (100gm) & Tata 1mg Medicated First Aid Dressing - Washproof, Bandages (20)
+                    - generic [ref=e1151]: combo pack of 2 Packs
+                    - generic [ref=e1153]:
+                      - generic [ref=e1176]: "4.3"
+                      - generic [ref=e1177]: (3410)
+                    - generic [ref=e1179]:
+                      - generic [ref=e1180]:
+                        - generic [ref=e1181]: "Discounted Price:"
+                        - text: ₹214
+                      - generic [ref=e1182]:
+                        - generic [ref=e1183]: "Original Price:"
+                        - text: ₹332
+                      - generic [ref=e1184]:
+                        - generic [ref=e1185]: "Discount Percentage:"
+                        - text: 36% off
+              - 'link "Prega News Advance Pregnancy Rapid Single-Step Test Kit Prega News Advance Pregnancy Rapid Single-Step Test Kit box of 1 Test Kit 3.8 (358) Get by 5pm, Today Original Price: ₹120" [ref=e1188] [cursor=pointer]':
+                - /url: /otc/prega-news-advance-pregnancy-rapid-single-step-test-kit-otc716250
+                - generic [ref=e1190]:
+                  - generic [ref=e1191]:
+                    - img "Prega News Advance Pregnancy Rapid Single-Step Test Kit"
+                  - generic [ref=e1192]:
+                    - generic [ref=e1193]: Prega News Advance Pregnancy Rapid Single-Step Test Kit
+                    - generic [ref=e1194]: box of 1 Test Kit
+                    - generic [ref=e1196]:
+                      - generic [ref=e1219]: "3.8"
+                      - generic [ref=e1220]: (358)
+                    - generic [ref=e1222]:
+                      - text: Get by
+                      - generic [ref=e1562]: 5pm, Today
+                    - generic [ref=e1226]:
+                      - generic [ref=e1227]: "Original Price:"
+                      - text: ₹120
+              - 'link "Combo Pack of Tata 1mg Pain Relief Spray (100gm) & Tata 1mg Pain Relief Gel (75gm) Combo Pack of Tata 1mg Pain Relief Spray (100gm) & Tata 1mg Pain Relief Gel (75gm) combo pack of 2 Packs 4.3 (1530) Discounted Price: ₹349 Original Price: ₹501 Discount Percentage: 30% off" [ref=e1230] [cursor=pointer]':
+                - /url: /otc/combo-pack-of-tata-1mg-pain-relief-spray-100gm-tata-1mg-pain-relief-gel-75gm-otc834762
+                - generic [ref=e1232]:
+                  - generic [ref=e1233]:
+                    - img "Combo Pack of Tata 1mg Pain Relief Spray (100gm) & Tata 1mg Pain Relief Gel (75gm)"
+                  - generic [ref=e1234]:
+                    - generic [ref=e1235]: Combo Pack of Tata 1mg Pain Relief Spray (100gm) & Tata 1mg Pain Relief Gel (75gm)
+                    - generic [ref=e1236]: combo pack of 2 Packs
+                    - generic [ref=e1238]:
+                      - generic [ref=e1261]: "4.3"
+                      - generic [ref=e1262]: (1530)
+                    - generic [ref=e1264]:
+                      - generic [ref=e1265]:
+                        - generic [ref=e1266]: "Discounted Price:"
+                        - text: ₹349
+                      - generic [ref=e1267]:
+                        - generic [ref=e1268]: "Original Price:"
+                        - text: ₹501
+                      - generic [ref=e1269]:
+                        - generic [ref=e1270]: "Discount Percentage:"
+                        - text: 30% off
+              - 'link "Clocip Anti-Fungal Dusting Powder | For Skin Infections, Itching, Rashes Clocip Anti-Fungal Dusting Powder | For Skin Infections, Itching, Rashes bottle of 75 gm Dusting Powder Get by 5pm, Today Discounted Price: ₹73 Original Price: ₹95.62 Discount Percentage: 24% off" [ref=e1273] [cursor=pointer]':
+                - /url: /drugs/clocip-anti-fungal-dusting-powder-for-skin-infections-itching-rashes-323270
+                - generic [ref=e1275]:
+                  - generic [ref=e1276]:
+                    - img "Clocip Anti-Fungal Dusting Powder | For Skin Infections, Itching, Rashes"
+                  - generic [ref=e1277]:
+                    - generic [ref=e1278]: Clocip Anti-Fungal Dusting Powder | For Skin Infections, Itching, Rashes
+                    - generic [ref=e1279]: bottle of 75 gm Dusting Powder
+                    - generic [ref=e1281]:
+                      - text: Get by
+                      - generic [ref=e1563]: 5pm, Today
+                    - generic [ref=e1284]:
+                      - generic [ref=e1285]:
+                        - generic [ref=e1286]: "Discounted Price:"
+                        - text: ₹73
+                      - generic [ref=e1287]:
+                        - generic [ref=e1288]: "Original Price:"
+                        - text: ₹95.62
+                      - generic [ref=e1289]:
+                        - generic [ref=e1290]: "Discount Percentage:"
+                        - text: 24% off
+              - 'link "Cipcal D3 (Cholecalciferol) Granules for Bone, Joint and Muscle Health Cipcal D3 (Cholecalciferol) Granules for Bone, Joint and Muscle Health sachet of 1 gm Granules 4.5 (1581) Get by 5pm, Today Discounted Price: ₹22.6 Original Price: ₹36.52 Discount Percentage: 38% off" [ref=e1293] [cursor=pointer]':
+                - /url: /otc/cipcal-d3-cholecalciferol-granules-for-bone-joint-and-muscle-health-otc180047
+                - generic [ref=e1295]:
+                  - generic [ref=e1296]:
+                    - img "Cipcal D3 (Cholecalciferol) Granules for Bone, Joint and Muscle Health"
+                  - generic [ref=e1297]:
+                    - generic [ref=e1298]: Cipcal D3 (Cholecalciferol) Granules for Bone, Joint and Muscle Health
+                    - generic [ref=e1299]: sachet of 1 gm Granules
+                    - generic [ref=e1301]:
+                      - generic [ref=e1324]: "4.5"
+                      - generic [ref=e1325]: (1581)
+                    - generic [ref=e1327]:
+                      - text: Get by
+                      - generic [ref=e1564]: 5pm, Today
+                    - generic [ref=e1330]:
+                      - generic [ref=e1331]:
+                        - generic [ref=e1332]: "Discounted Price:"
+                        - text: ₹22.6
+                      - generic [ref=e1333]:
+                        - generic [ref=e1334]: "Original Price:"
+                        - text: ₹36.52
+                      - generic [ref=e1335]:
+                        - generic [ref=e1336]: "Discount Percentage:"
+                        - text: 38% off
+              - 'link "Combo Pack of Tata 1mg Elbow Support Large & Tata 1mg Pain Relief Spray (100gm) Combo Pack of Tata 1mg Elbow Support Large & Tata 1mg Pain Relief Spray (100gm) combo pack of 2 Packs 4.2 (1066) Discounted Price: ₹314 Original Price: ₹471 Discount Percentage: 33% off" [ref=e1339] [cursor=pointer]':
+                - /url: /otc/combo-pack-of-tata-1mg-elbow-support-large-tata-1mg-pain-relief-spray-100gm-otc864959
+                - generic [ref=e1341]:
+                  - generic [ref=e1342]:
+                    - img "Combo Pack of Tata 1mg Elbow Support Large & Tata 1mg Pain Relief Spray (100gm)"
+                  - generic [ref=e1343]:
+                    - generic [ref=e1344]: Combo Pack of Tata 1mg Elbow Support Large & Tata 1mg Pain Relief Spray (100gm)
+                    - generic [ref=e1345]: combo pack of 2 Packs
+                    - generic [ref=e1347]:
+                      - generic [ref=e1370]: "4.2"
+                      - generic [ref=e1371]: (1066)
+                    - generic [ref=e1373]:
+                      - generic [ref=e1374]:
+                        - generic [ref=e1375]: "Discounted Price:"
+                        - text: ₹314
+                      - generic [ref=e1376]:
+                        - generic [ref=e1377]: "Original Price:"
+                        - text: ₹471
+                      - generic [ref=e1378]:
+                        - generic [ref=e1379]: "Discount Percentage:"
+                        - text: 33% off
+              - 'link "Pain Relief Spray for Lower Back Pain, Joint Pain, Neck Pain & Sprain | by Tata 1mg Pain Relief Spray for Lower Back Pain, Joint Pain, Neck Pain & Sprain | by Tata 1mg bottle of 100 gm Spray 4.3 (918) Get by Today Discounted Price: ₹176 Original Price: ₹276 Discount Percentage: 36% off" [ref=e1382] [cursor=pointer]':
+                - /url: /otc/pain-relief-spray-for-lower-back-pain-joint-pain-neck-pain-sprain-by-tata-1mg-otc805278
+                - generic [ref=e1384]:
+                  - generic [ref=e1385]:
+                    - img "Pain Relief Spray for Lower Back Pain, Joint Pain, Neck Pain & Sprain | by Tata 1mg"
+                  - generic [ref=e1386]:
+                    - generic [ref=e1387]: Pain Relief Spray for Lower Back Pain, Joint Pain, Neck Pain & Sprain | by Tata 1mg
+                    - generic [ref=e1388]: bottle of 100 gm Spray
+                    - generic [ref=e1390]:
+                      - generic [ref=e1413]: "4.3"
+                      - generic [ref=e1414]: (918)
+                    - generic [ref=e1416]:
+                      - text: Get by
+                      - generic [ref=e1565]: Today
+                    - generic [ref=e1419]:
+                      - generic [ref=e1420]:
+                        - generic [ref=e1421]: "Discounted Price:"
+                        - text: ₹176
+                      - generic [ref=e1422]:
+                        - generic [ref=e1423]: "Original Price:"
+                        - text: ₹276
+                      - generic [ref=e1424]:
+                        - generic [ref=e1425]: "Discount Percentage:"
+                        - text: 36% off
+              - 'link "Tugain Twins 5 Solution for Hair Growth(60ml Each) Tugain Twins 5 Solution for Hair Growth(60ml Each) Kit of 2 bottles Get by 5pm, Today Discounted Price: ₹1287 Original Price: ₹1715.7 Discount Percentage: 25% off" [ref=e1428] [cursor=pointer]':
+                - /url: /drugs/tugain-twins-5-solution-for-hair-growth-60ml-each-619625
+                - generic [ref=e1430]:
+                  - generic [ref=e1431]:
+                    - img "Tugain Twins 5 Solution for Hair Growth(60ml Each)"
+                  - generic [ref=e1432]:
+                    - generic [ref=e1433]: Tugain Twins 5 Solution for Hair Growth(60ml Each)
+                    - generic [ref=e1434]: Kit of 2 bottles
+                    - generic [ref=e1436]:
+                      - text: Get by
+                      - generic [ref=e1566]: 5pm, Today
+                    - generic [ref=e1439]:
+                      - generic [ref=e1440]:
+                        - generic [ref=e1441]: "Discounted Price:"
+                        - text: ₹1287
+                      - generic [ref=e1442]:
+                        - generic [ref=e1443]: "Original Price:"
+                        - text: ₹1715.7
+                      - generic [ref=e1444]:
+                        - generic [ref=e1445]: "Discount Percentage:"
+                        - text: 25% off
+      - generic [ref=e1448]:
+        - generic [ref=e1449]:
+          - img "phone" [ref=e1567]
+          - generic [ref=e1451]:
+            - generic [ref=e1452]: Order Medicines on Call
+            - generic [ref=e1453]: Call us at 1800-212-2323 or get a call back
+        - generic [ref=e1455]:
+          - generic [ref=e1456]:
+            - img "India Flag" [ref=e1569]
+            - generic [ref=e1458]: "+91"
+            - textbox "Phone number" [ref=e1460]:
+              - /placeholder: Enter Phone Number
+          - button "Get a Call to Order Medicines" [ref=e1463] [cursor=pointer]
+          - button "Close" [ref=e1466] [cursor=pointer]:
+            - img "cross_icon" [ref=e1570]

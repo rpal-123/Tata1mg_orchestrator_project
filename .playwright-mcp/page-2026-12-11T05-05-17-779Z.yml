@@ -1,0 +1,12 @@
+- generic [ref=f60e2]:
+  - generic [ref=f60e5]:
+    - generic [ref=f60e6]:
+      - link [ref=f60e7] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f60e9]:
+        - generic [ref=f60e10]: Search for Medicines and Health Products
+        - textbox "Search for Medicines and Health Products" [ref=f60e11]
+        - generic [ref=f60e12] [cursor=pointer]
+    - link "Need Help?" [ref=f60e14] [cursor=pointer]:
+      - /url: /help
+  - main [ref=f60e17]

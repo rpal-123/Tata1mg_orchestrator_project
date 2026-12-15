@@ -1,0 +1,1473 @@
+- generic [ref=f35e2]:
+  - generic [ref=f35e3]:
+    - generic [ref=f35e5]:
+      - generic [ref=f35e6]:
+        - link [ref=f35e101] [cursor=pointer]:
+          - /url: /
+          - img "Tata 1mg logo" [ref=f35e102]
+        - generic [ref=f35e8]:
+          - link "MEDICINES" [ref=f35e9] [cursor=pointer]:
+            - /url: /
+          - link "LAB TESTS" [ref=f35e11] [cursor=pointer]:
+            - /url: /labs/
+          - link "CONSULT DOCTORS" [ref=f35e13] [cursor=pointer]:
+            - /url: /online-doctor-consultation
+          - link "CANCER CARE" [ref=f35e15] [cursor=pointer]:
+            - /url: /cancer-care/home
+          - link "AYURVEDA" [ref=f35e17] [cursor=pointer]:
+            - /url: /ayurveda
+          - link "PARTNERSHIPS" [ref=f35e19] [cursor=pointer]:
+            - /url: /partnerships
+          - link "CORPORATES" [ref=f35e21] [cursor=pointer]:
+            - /url: /partnerships/corporate-wellness
+          - link "CARE PLAN SAVE MORE" [ref=f35e103] [cursor=pointer]:
+            - /url: https://www.1mg.com/subscription-plan/myplan
+            - generic [ref=f35e24]: CARE PLAN
+            - generic [ref=f35e104]: SAVE MORE
+      - generic [ref=f35e25]:
+        - generic [ref=f35e27]:
+          - link "Login" [ref=f35e28]
+          - generic [ref=f35e30]: "|"
+          - link "Signup" [ref=f35e31]
+        - link "Offers" [ref=f35e33] [cursor=pointer]:
+          - /url: /offers
+        - link "2 cart icon" [ref=f35e105] [cursor=pointer]:
+          - /url: /cart
+          - generic [ref=f35e106]: "2"
+          - img "cart icon" [ref=f35e108]
+        - link "Need Help?" [ref=f35e36] [cursor=pointer]:
+          - /url: /help
+    - generic [ref=f35e39]:
+      - generic [ref=f35e40]:
+        - generic [ref=f35e41]:
+          - img "Location Icon" [ref=f35e109]
+          - generic [ref=f35e42]: Enter your city
+          - textbox "Enter your city" [ref=f35e44]: Gurgaon
+          - img "GPS icon" [ref=f35e110]
+        - generic [ref=f35e45]:
+          - generic [ref=f35e46]: Search for Medicines and Health Products
+          - textbox "Search for Medicines and Health Products" [ref=f35e47]
+          - img "search icon" [ref=f35e111] [cursor=pointer]
+      - generic [ref=f35e49]:
+        - generic [ref=f35e50]:
+          - img "quick order" [ref=f35e112]
+          - generic [ref=f35e51]: QUICK BUY! Get up to 25% off on medicines*
+        - link [ref=f35e52] [cursor=pointer]:
+          - /url: /done-in-one/prescription-order
+          - button "Quick order" [ref=f35e53]
+    - list [ref=f35e57]:
+      - listitem [ref=f35e113]:
+        - generic [ref=f35e114]:
+          - link "Health Resource Center" [ref=f35e115]
+          - img "chevron down" [ref=f35e116]
+      - listitem [ref=f35e117]:
+        - generic [ref=f35e118]:
+          - link "Winter Care" [ref=f35e119] [cursor=pointer]:
+            - /url: /categories/winter-care-4109
+          - img "chevron down" [ref=f35e120]
+      - listitem [ref=f35e121]:
+        - generic [ref=f35e122]:
+          - link "Vitamins & Nutrition" [ref=f35e123] [cursor=pointer]:
+            - /url: /categories/vitamins-nutrition-5
+          - img "chevron down" [ref=f35e124]
+      - listitem [ref=f35e125]:
+        - generic [ref=f35e126]:
+          - link "Fitness & Health" [ref=f35e127] [cursor=pointer]:
+            - /url: /categories/fitness-health-7
+          - img "chevron down" [ref=f35e128]
+      - listitem [ref=f35e129]:
+        - generic [ref=f35e130]:
+          - link "Personal Care Products" [ref=f35e131] [cursor=pointer]:
+            - /url: /categories/personal-care-products-18
+          - img "chevron down" [ref=f35e132]
+      - listitem [ref=f35e133]:
+        - generic [ref=f35e134]:
+          - link "Healthcare Devices" [ref=f35e135] [cursor=pointer]:
+            - /url: /categories/medical-devices-12
+          - img "chevron down" [ref=f35e136]
+      - listitem [ref=f35e137]:
+        - generic [ref=f35e138]:
+          - link "Ayurveda" [ref=f35e139] [cursor=pointer]:
+            - /url: /categories/ayurveda-45
+          - img "chevron down" [ref=f35e140]
+      - listitem [ref=f35e141]:
+        - generic [ref=f35e142]:
+          - link "Homeopathy" [ref=f35e143] [cursor=pointer]:
+            - /url: /categories/homeopathy-57
+          - img "chevron down" [ref=f35e144]
+      - listitem [ref=f35e145]:
+        - generic [ref=f35e146]:
+          - link "Pet Care" [ref=f35e147] [cursor=pointer]:
+            - /url: /categories/pet-care-612
+          - img "chevron down" [ref=f35e148]
+  - main [ref=f35e68]:
+    - generic [ref=f35e149]:
+      - generic [ref=f35e151]:
+        - generic [ref=f35e152]: Filters
+        - generic [ref=f35e156]:
+          - heading "Brands" [level=3] [ref=f35e157]
+          - textbox "Search Brands" [ref=f35e161]
+          - generic [ref=f35e162]:
+            - generic [ref=f35e164] [cursor=pointer]:
+              - checkbox "Select Carent" [ref=f35e165]
+              - generic [ref=f35e166]:
+                - generic [ref=f35e167]: Carent
+                - generic [ref=f35e168]: "13"
+            - generic [ref=f35e170] [cursor=pointer]:
+              - checkbox "Select Dr. Odin" [ref=f35e171]
+              - generic [ref=f35e172]:
+                - generic [ref=f35e173]: Dr. Odin
+                - generic [ref=f35e174]: "12"
+            - generic [ref=f35e176] [cursor=pointer]:
+              - checkbox "Select Beurer" [ref=f35e177]
+              - generic [ref=f35e178]:
+                - generic [ref=f35e179]: Beurer
+                - generic [ref=f35e180]: "6"
+            - generic [ref=f35e182] [cursor=pointer]:
+              - checkbox "Select Medtech" [ref=f35e183]
+              - generic [ref=f35e184]:
+                - generic [ref=f35e185]: Medtech
+                - generic [ref=f35e186]: "5"
+            - generic [ref=f35e188] [cursor=pointer]:
+              - checkbox "Select Ambitech" [ref=f35e189]
+              - generic [ref=f35e190]:
+                - generic [ref=f35e191]: Ambitech
+                - generic [ref=f35e192]: "4"
+            - generic [ref=f35e194] [cursor=pointer]:
+              - checkbox "Select MCP" [ref=f35e195]
+              - generic [ref=f35e196]:
+                - generic [ref=f35e197]: MCP
+                - generic [ref=f35e198]: "4"
+            - generic [ref=f35e200] [cursor=pointer]:
+              - checkbox "Select Rossmax" [ref=f35e201]
+              - generic [ref=f35e202]:
+                - generic [ref=f35e203]: Rossmax
+                - generic [ref=f35e204]: "4"
+            - generic [ref=f35e206] [cursor=pointer]:
+              - checkbox "Select St Johns" [ref=f35e207]
+              - generic [ref=f35e208]:
+                - generic [ref=f35e209]: St Johns
+                - generic [ref=f35e210]: "4"
+            - generic [ref=f35e212] [cursor=pointer]:
+              - checkbox "Select Intex" [ref=f35e213]
+              - generic [ref=f35e214]:
+                - generic [ref=f35e215]: Intex
+                - generic [ref=f35e216]: "3"
+            - generic [ref=f35e218] [cursor=pointer]:
+              - checkbox "Select Medicon" [ref=f35e219]
+              - generic [ref=f35e220]:
+                - generic [ref=f35e221]: Medicon
+                - generic [ref=f35e222]: "3"
+            - generic [ref=f35e224] [cursor=pointer]:
+              - checkbox "Select Mowell" [ref=f35e225]
+              - generic [ref=f35e226]:
+                - generic [ref=f35e227]: Mowell
+                - generic [ref=f35e228]: "3"
+            - generic [ref=f35e230] [cursor=pointer]:
+              - checkbox "Select Nanz Comfort" [ref=f35e231]
+              - generic [ref=f35e232]:
+                - generic [ref=f35e233]: Nanz Comfort
+                - generic [ref=f35e234]: "3"
+            - generic [ref=f35e236] [cursor=pointer]:
+              - checkbox "Select Sahyog Wellness" [ref=f35e237]
+              - generic [ref=f35e238]:
+                - generic [ref=f35e239]: Sahyog Wellness
+                - generic [ref=f35e240]: "3"
+            - generic [ref=f35e242] [cursor=pointer]:
+              - checkbox "Select Tata 1mg" [ref=f35e243]
+              - generic [ref=f35e244]:
+                - generic [ref=f35e245]: Tata 1mg
+                - generic [ref=f35e246]: "3"
+            - generic [ref=f35e248] [cursor=pointer]:
+              - checkbox "Select Virtual Combo Brand" [ref=f35e249]
+              - generic [ref=f35e250]:
+                - generic [ref=f35e251]: Virtual Combo Brand
+                - generic [ref=f35e252]: "3"
+            - generic [ref=f35e254] [cursor=pointer]:
+              - checkbox "Select Assure" [ref=f35e255]
+              - generic [ref=f35e256]:
+                - generic [ref=f35e257]: Assure
+                - generic [ref=f35e258]: "2"
+            - generic [ref=f35e260] [cursor=pointer]:
+              - checkbox "Select BPL" [ref=f35e261]
+              - generic [ref=f35e262]:
+                - generic [ref=f35e263]: BPL
+                - generic [ref=f35e264]: "2"
+            - generic [ref=f35e266] [cursor=pointer]:
+              - checkbox "Select Control D" [ref=f35e267]
+              - generic [ref=f35e268]:
+                - generic [ref=f35e269]: Control D
+                - generic [ref=f35e270]: "2"
+            - generic [ref=f35e272] [cursor=pointer]:
+              - checkbox "Select Dr Morepen" [ref=f35e273]
+              - generic [ref=f35e274]:
+                - generic [ref=f35e275]: Dr Morepen
+                - generic [ref=f35e276]: "2"
+            - generic [ref=f35e278] [cursor=pointer]:
+              - checkbox "Select Firstmed" [ref=f35e279]
+              - generic [ref=f35e280]:
+                - generic [ref=f35e281]: Firstmed
+                - generic [ref=f35e282]: "2"
+            - generic [ref=f35e284] [cursor=pointer]:
+              - checkbox "Select Shikon" [ref=f35e285]
+              - generic [ref=f35e286]:
+                - generic [ref=f35e287]: Shikon
+                - generic [ref=f35e288]: "2"
+            - generic [ref=f35e290] [cursor=pointer]:
+              - checkbox "Select Vandelay" [ref=f35e291]
+              - generic [ref=f35e292]:
+                - generic [ref=f35e293]: Vandelay
+                - generic [ref=f35e294]: "2"
+            - generic [ref=f35e296] [cursor=pointer]:
+              - checkbox "Select iGRiD" [ref=f35e297]
+              - generic [ref=f35e298]:
+                - generic [ref=f35e299]: iGRiD
+                - generic [ref=f35e300]: "2"
+            - generic [ref=f35e302] [cursor=pointer]:
+              - checkbox "Select 1Mile" [ref=f35e303]
+              - generic [ref=f35e304]:
+                - generic [ref=f35e305]: 1Mile
+                - generic [ref=f35e306]: "1"
+            - generic [ref=f35e308] [cursor=pointer]:
+              - checkbox "Select AccuSure" [ref=f35e309]
+              - generic [ref=f35e310]:
+                - generic [ref=f35e311]: AccuSure
+                - generic [ref=f35e312]: "1"
+            - generic [ref=f35e314] [cursor=pointer]:
+              - checkbox "Select Amkay" [ref=f35e315]
+              - generic [ref=f35e316]:
+                - generic [ref=f35e317]: Amkay
+                - generic [ref=f35e318]: "1"
+            - generic [ref=f35e320] [cursor=pointer]:
+              - checkbox "Select Beesoft" [ref=f35e321]
+              - generic [ref=f35e322]:
+                - generic [ref=f35e323]: Beesoft
+                - generic [ref=f35e324]: "1"
+            - generic [ref=f35e326] [cursor=pointer]:
+              - checkbox "Select Bos Medicare Surgical" [ref=f35e327]
+              - generic [ref=f35e328]:
+                - generic [ref=f35e329]: Bos Medicare Surgical
+                - generic [ref=f35e330]: "1"
+            - generic [ref=f35e332] [cursor=pointer]:
+              - checkbox "Select Dr Amgenic" [ref=f35e333]
+              - generic [ref=f35e334]:
+                - generic [ref=f35e335]: Dr Amgenic
+                - generic [ref=f35e336]: "1"
+            - generic [ref=f35e338] [cursor=pointer]:
+              - checkbox "Select Dr Diaz" [ref=f35e339]
+              - generic [ref=f35e340]:
+                - generic [ref=f35e341]: Dr Diaz
+                - generic [ref=f35e342]: "1"
+            - generic [ref=f35e344] [cursor=pointer]:
+              - checkbox "Select Dr Physio" [ref=f35e345]
+              - generic [ref=f35e346]:
+                - generic [ref=f35e347]: Dr Physio
+                - generic [ref=f35e348]: "1"
+            - generic [ref=f35e350] [cursor=pointer]:
+              - checkbox "Select Dr Trust USA" [ref=f35e351]
+              - generic [ref=f35e352]:
+                - generic [ref=f35e353]: Dr Trust USA
+                - generic [ref=f35e354]: "1"
+            - generic [ref=f35e356] [cursor=pointer]:
+              - checkbox "Select Dr. Gene" [ref=f35e357]
+              - generic [ref=f35e358]:
+                - generic [ref=f35e359]: Dr. Gene
+                - generic [ref=f35e360]: "1"
+            - generic [ref=f35e362] [cursor=pointer]:
+              - checkbox "Select Dr. Seibert" [ref=f35e363]
+              - generic [ref=f35e364]:
+                - generic [ref=f35e365]: Dr. Seibert
+                - generic [ref=f35e366]: "1"
+            - generic [ref=f35e368] [cursor=pointer]:
+              - checkbox "Select Dr.Path" [ref=f35e369]
+              - generic [ref=f35e370]:
+                - generic [ref=f35e371]: Dr.Path
+                - generic [ref=f35e372]: "1"
+            - generic [ref=f35e374] [cursor=pointer]:
+              - checkbox "Select Floh" [ref=f35e375]
+              - generic [ref=f35e376]:
+                - generic [ref=f35e377]: Floh
+                - generic [ref=f35e378]: "1"
+            - generic [ref=f35e380] [cursor=pointer]:
+              - checkbox "Select HeTaida" [ref=f35e381]
+              - generic [ref=f35e382]:
+                - generic [ref=f35e383]: HeTaida
+                - generic [ref=f35e384]: "1"
+            - generic [ref=f35e386] [cursor=pointer]:
+              - checkbox "Select HealthSense" [ref=f35e387]
+              - generic [ref=f35e388]:
+                - generic [ref=f35e389]: HealthSense
+                - generic [ref=f35e390]: "1"
+            - generic [ref=f35e392] [cursor=pointer]:
+              - checkbox "Select Healthshine" [ref=f35e393]
+              - generic [ref=f35e394]:
+                - generic [ref=f35e395]: Healthshine
+                - generic [ref=f35e396]: "1"
+            - generic [ref=f35e398] [cursor=pointer]:
+              - checkbox "Select Hicks" [ref=f35e399]
+              - generic [ref=f35e400]:
+                - generic [ref=f35e401]: Hicks
+                - generic [ref=f35e402]: "1"
+            - generic [ref=f35e404] [cursor=pointer]:
+              - checkbox "Select Janitri" [ref=f35e405]
+              - generic [ref=f35e406]:
+                - generic [ref=f35e407]: Janitri
+                - generic [ref=f35e408]: "1"
+            - generic [ref=f35e410] [cursor=pointer]:
+              - checkbox "Select Jumper" [ref=f35e411]
+              - generic [ref=f35e412]:
+                - generic [ref=f35e413]: Jumper
+                - generic [ref=f35e414]: "1"
+            - generic [ref=f35e416] [cursor=pointer]:
+              - checkbox "Select K-Life" [ref=f35e417]
+              - generic [ref=f35e418]:
+                - generic [ref=f35e419]: K-Life
+                - generic [ref=f35e420]: "1"
+            - generic [ref=f35e422] [cursor=pointer]:
+              - checkbox "Select Luxus" [ref=f35e423]
+              - generic [ref=f35e424]:
+                - generic [ref=f35e425]: Luxus
+                - generic [ref=f35e426]: "1"
+            - generic [ref=f35e428] [cursor=pointer]:
+              - checkbox "Select Makers" [ref=f35e429]
+              - generic [ref=f35e430]:
+                - generic [ref=f35e431]: Makers
+                - generic [ref=f35e432]: "1"
+            - generic [ref=f35e434] [cursor=pointer]:
+              - checkbox "Select Medisoft" [ref=f35e435]
+              - generic [ref=f35e436]:
+                - generic [ref=f35e437]: Medisoft
+                - generic [ref=f35e438]: "1"
+            - generic [ref=f35e440] [cursor=pointer]:
+              - checkbox "Select Micro Wellness" [ref=f35e441]
+              - generic [ref=f35e442]:
+                - generic [ref=f35e443]: Micro Wellness
+                - generic [ref=f35e444]: "1"
+            - generic [ref=f35e446] [cursor=pointer]:
+              - checkbox "Select Microtek" [ref=f35e447]
+              - generic [ref=f35e448]:
+                - generic [ref=f35e449]: Microtek
+                - generic [ref=f35e450]: "1"
+            - generic [ref=f35e452] [cursor=pointer]:
+              - checkbox "Select Mycure" [ref=f35e453]
+              - generic [ref=f35e454]:
+                - generic [ref=f35e455]: Mycure
+                - generic [ref=f35e456]: "1"
+            - generic [ref=f35e458] [cursor=pointer]:
+              - checkbox "Select Omron" [ref=f35e459]
+              - generic [ref=f35e460]:
+                - generic [ref=f35e461]: Omron
+                - generic [ref=f35e462]: "1"
+            - generic [ref=f35e464] [cursor=pointer]:
+              - checkbox "Select Optima" [ref=f35e465]
+              - generic [ref=f35e466]:
+                - generic [ref=f35e467]: Optima
+                - generic [ref=f35e468]: "1"
+            - generic [ref=f35e470] [cursor=pointer]:
+              - checkbox "Select Osr Medplus" [ref=f35e471]
+              - generic [ref=f35e472]:
+                - generic [ref=f35e473]: Osr Medplus
+                - generic [ref=f35e474]: "1"
+            - generic [ref=f35e476] [cursor=pointer]:
+              - checkbox "Select Ozocheck" [ref=f35e477]
+              - generic [ref=f35e478]:
+                - generic [ref=f35e479]: Ozocheck
+                - generic [ref=f35e480]: "1"
+            - generic [ref=f35e482] [cursor=pointer]:
+              - checkbox "Select Romsons" [ref=f35e483]
+              - generic [ref=f35e484]:
+                - generic [ref=f35e485]: Romsons
+                - generic [ref=f35e486]: "1"
+            - generic [ref=f35e488] [cursor=pointer]:
+              - checkbox "Select Sara+Care" [ref=f35e489]
+              - generic [ref=f35e490]:
+                - generic [ref=f35e491]: Sara+Care
+                - generic [ref=f35e492]: "1"
+            - generic [ref=f35e494] [cursor=pointer]:
+              - checkbox "Select Sinew Nutrition" [ref=f35e495]
+              - generic [ref=f35e496]:
+                - generic [ref=f35e497]: Sinew Nutrition
+                - generic [ref=f35e498]: "1"
+            - generic [ref=f35e500] [cursor=pointer]:
+              - checkbox "Select Stergic" [ref=f35e501]
+              - generic [ref=f35e502]:
+                - generic [ref=f35e503]: Stergic
+                - generic [ref=f35e504]: "1"
+            - generic [ref=f35e506] [cursor=pointer]:
+              - checkbox "Select Thyrocare" [ref=f35e507]
+              - generic [ref=f35e508]:
+                - generic [ref=f35e509]: Thyrocare
+                - generic [ref=f35e510]: "1"
+            - generic [ref=f35e512] [cursor=pointer]:
+              - checkbox "Select Topnotch" [ref=f35e513]
+              - generic [ref=f35e514]:
+                - generic [ref=f35e515]: Topnotch
+                - generic [ref=f35e516]: "1"
+            - generic [ref=f35e518] [cursor=pointer]:
+              - checkbox "Select Tushti" [ref=f35e519]
+              - generic [ref=f35e520]:
+                - generic [ref=f35e521]: Tushti
+                - generic [ref=f35e522]: "1"
+            - generic [ref=f35e524] [cursor=pointer]:
+              - checkbox "Select Yobekan" [ref=f35e525]
+              - generic [ref=f35e526]:
+                - generic [ref=f35e527]: Yobekan
+                - generic [ref=f35e528]: "1"
+            - generic [ref=f35e530] [cursor=pointer]:
+              - checkbox "Select SpiceJet" [disabled] [ref=f35e531]
+              - generic [ref=f35e532]:
+                - generic [ref=f35e533]: SpiceJet
+                - generic [ref=f35e534]: "0"
+            - generic [ref=f35e536] [cursor=pointer]:
+              - checkbox "Select Arokleen" [disabled] [ref=f35e537]
+              - generic [ref=f35e538]:
+                - generic [ref=f35e539]: Arokleen
+                - generic [ref=f35e540]: "0"
+            - generic [ref=f35e542] [cursor=pointer]:
+              - checkbox "Select Charmi Impex" [disabled] [ref=f35e543]
+              - generic [ref=f35e544]:
+                - generic [ref=f35e545]: Charmi Impex
+                - generic [ref=f35e546]: "0"
+            - generic [ref=f35e548] [cursor=pointer]:
+              - checkbox "Select Circa" [disabled] [ref=f35e549]
+              - generic [ref=f35e550]:
+                - generic [ref=f35e551]: Circa
+                - generic [ref=f35e552]: "0"
+            - generic [ref=f35e554] [cursor=pointer]:
+              - checkbox "Select Cloc" [disabled] [ref=f35e555]
+              - generic [ref=f35e556]:
+                - generic [ref=f35e557]: Cloc
+                - generic [ref=f35e558]: "0"
+            - generic [ref=f35e560] [cursor=pointer]:
+              - checkbox "Select Docbel" [disabled] [ref=f35e561]
+              - generic [ref=f35e562]:
+                - generic [ref=f35e563]: Docbel
+                - generic [ref=f35e564]: "0"
+            - generic [ref=f35e566] [cursor=pointer]:
+              - checkbox "Select Glutape" [disabled] [ref=f35e567]
+              - generic [ref=f35e568]:
+                - generic [ref=f35e569]: Glutape
+                - generic [ref=f35e570]: "0"
+            - generic [ref=f35e572] [cursor=pointer]:
+              - checkbox "Select Hanimax" [disabled] [ref=f35e573]
+              - generic [ref=f35e574]:
+                - generic [ref=f35e575]: Hanimax
+                - generic [ref=f35e576]: "0"
+            - generic [ref=f35e578] [cursor=pointer]:
+              - checkbox "Select Hetero Healthcare" [disabled] [ref=f35e579]
+              - generic [ref=f35e580]:
+                - generic [ref=f35e581]: Hetero Healthcare
+                - generic [ref=f35e582]: "0"
+            - generic [ref=f35e584] [cursor=pointer]:
+              - checkbox "Select Impex" [disabled] [ref=f35e585]
+              - generic [ref=f35e586]:
+                - generic [ref=f35e587]: Impex
+                - generic [ref=f35e588]: "0"
+            - generic [ref=f35e590] [cursor=pointer]:
+              - checkbox "Select Kalor" [disabled] [ref=f35e591]
+              - generic [ref=f35e592]:
+                - generic [ref=f35e593]: Kalor
+                - generic [ref=f35e594]: "0"
+            - generic [ref=f35e596] [cursor=pointer]:
+              - checkbox "Select Mee Mee" [disabled] [ref=f35e597]
+              - generic [ref=f35e598]:
+                - generic [ref=f35e599]: Mee Mee
+                - generic [ref=f35e600]: "0"
+            - generic [ref=f35e602] [cursor=pointer]:
+              - checkbox "Select PHS" [disabled] [ref=f35e603]
+              - generic [ref=f35e604]:
+                - generic [ref=f35e605]: PHS
+                - generic [ref=f35e606]: "0"
+            - generic [ref=f35e608] [cursor=pointer]:
+              - checkbox "Select Praxis" [disabled] [ref=f35e609]
+              - generic [ref=f35e610]:
+                - generic [ref=f35e611]: Praxis
+                - generic [ref=f35e612]: "0"
+            - generic [ref=f35e614] [cursor=pointer]:
+              - checkbox "Select RGB" [disabled] [ref=f35e615]
+              - generic [ref=f35e616]:
+                - generic [ref=f35e617]: RGB
+                - generic [ref=f35e618]: "0"
+            - generic [ref=f35e620] [cursor=pointer]:
+              - checkbox "Select Safe-O-Kid" [disabled] [ref=f35e621]
+              - generic [ref=f35e622]:
+                - generic [ref=f35e623]: Safe-O-Kid
+                - generic [ref=f35e624]: "0"
+            - generic [ref=f35e626] [cursor=pointer]:
+              - checkbox "Select TCL" [disabled] [ref=f35e627]
+              - generic [ref=f35e628]:
+                - generic [ref=f35e629]: TCL
+                - generic [ref=f35e630]: "0"
+            - generic [ref=f35e632] [cursor=pointer]:
+              - checkbox "Select Trueview" [disabled] [ref=f35e633]
+              - generic [ref=f35e634]:
+                - generic [ref=f35e635]: Trueview
+                - generic [ref=f35e636]: "0"
+            - generic [ref=f35e638] [cursor=pointer]:
+              - checkbox "Select Uni-T" [disabled] [ref=f35e639]
+              - generic [ref=f35e640]:
+                - generic [ref=f35e641]: Uni-T
+                - generic [ref=f35e642]: "0"
+            - generic [ref=f35e644] [cursor=pointer]:
+              - checkbox "Select beatXP" [disabled] [ref=f35e645]
+              - generic [ref=f35e646]:
+                - generic [ref=f35e647]: beatXP
+                - generic [ref=f35e648]: "0"
+            - generic [ref=f35e650] [cursor=pointer]:
+              - checkbox "Select xiTix" [disabled] [ref=f35e651]
+              - generic [ref=f35e652]:
+                - generic [ref=f35e653]: xiTix
+                - generic [ref=f35e654]: "0"
+        - generic [ref=f35e656]:
+          - heading "Product form" [level=3] [ref=f35e657]
+          - generic [ref=f35e658]:
+            - generic [ref=f35e660] [cursor=pointer]:
+              - checkbox "Select Unit" [ref=f35e661]
+              - generic [ref=f35e662]:
+                - generic [ref=f35e663]: Unit
+                - generic [ref=f35e664]: "111"
+            - generic [ref=f35e666] [cursor=pointer]:
+              - checkbox "Select Kit" [ref=f35e667]
+              - generic [ref=f35e668]:
+                - generic [ref=f35e669]: Kit
+                - generic [ref=f35e670]: "8"
+            - generic [ref=f35e672] [cursor=pointer]:
+              - checkbox "Select Pack" [ref=f35e673]
+              - generic [ref=f35e674]:
+                - generic [ref=f35e675]: Pack
+                - generic [ref=f35e676]: "4"
+            - generic [ref=f35e678] [cursor=pointer]:
+              - checkbox "Select Device" [ref=f35e679]
+              - generic [ref=f35e680]:
+                - generic [ref=f35e681]: Device
+                - generic [ref=f35e682]: "2"
+            - generic [ref=f35e684] [cursor=pointer]:
+              - checkbox "Select Massager" [ref=f35e685]
+              - generic [ref=f35e686]:
+                - generic [ref=f35e687]: Massager
+                - generic [ref=f35e688]: "1"
+            - generic [ref=f35e690] [cursor=pointer]:
+              - checkbox "Select Soap" [ref=f35e691]
+              - generic [ref=f35e692]:
+                - generic [ref=f35e693]: Soap
+                - generic [ref=f35e694]: "1"
+        - generic [ref=f35e696]:
+          - heading "Prescription required" [level=3] [ref=f35e697]
+          - generic [ref=f35e698]:
+            - generic [ref=f35e700] [cursor=pointer]:
+              - checkbox "Select Not Required" [ref=f35e701]
+              - generic [ref=f35e702]:
+                - generic [ref=f35e703]: Not Required
+                - generic [ref=f35e704]: "126"
+            - generic [ref=f35e706] [cursor=pointer]:
+              - checkbox "Select Required" [ref=f35e707]
+              - generic [ref=f35e708]:
+                - generic [ref=f35e709]: Required
+                - generic [ref=f35e710]: "1"
+        - generic [ref=f35e712]:
+          - heading "Uses" [level=3] [ref=f35e713]
+          - generic [ref=f35e714]:
+            - generic [ref=f35e716] [cursor=pointer]:
+              - checkbox "Select Fever & Pain Management" [ref=f35e717]
+              - generic [ref=f35e718]:
+                - generic [ref=f35e719]: Fever & Pain Management
+                - generic [ref=f35e720]: "108"
+            - generic [ref=f35e722] [cursor=pointer]:
+              - checkbox "Select Diagnostic Aids" [ref=f35e723]
+              - generic [ref=f35e724]:
+                - generic [ref=f35e725]: Diagnostic Aids
+                - generic [ref=f35e726]: "26"
+            - generic [ref=f35e728] [cursor=pointer]:
+              - checkbox "Select Daily living aids" [ref=f35e729]
+              - generic [ref=f35e730]:
+                - generic [ref=f35e731]: Daily living aids
+                - generic [ref=f35e732]: "6"
+            - generic [ref=f35e734] [cursor=pointer]:
+              - checkbox "Select Respiratory Care" [ref=f35e735]
+              - generic [ref=f35e736]:
+                - generic [ref=f35e737]: Respiratory Care
+                - generic [ref=f35e738]: "6"
+            - generic [ref=f35e740] [cursor=pointer]:
+              - checkbox "Select First Aid" [ref=f35e741]
+              - generic [ref=f35e742]:
+                - generic [ref=f35e743]: First Aid
+                - generic [ref=f35e744]: "4"
+            - generic [ref=f35e746] [cursor=pointer]:
+              - checkbox "Select Surgical Aids" [ref=f35e747]
+              - generic [ref=f35e748]:
+                - generic [ref=f35e749]: Surgical Aids
+                - generic [ref=f35e750]: "3"
+            - generic [ref=f35e752] [cursor=pointer]:
+              - checkbox "Select Bone, Joint & Muscle Care" [ref=f35e753]
+              - generic [ref=f35e754]:
+                - generic [ref=f35e755]: Bone, Joint & Muscle Care
+                - generic [ref=f35e756]: "1"
+            - generic [ref=f35e758] [cursor=pointer]:
+              - checkbox "Select Cardiac Care" [ref=f35e759]
+              - generic [ref=f35e760]:
+                - generic [ref=f35e761]: Cardiac Care
+                - generic [ref=f35e762]: "1"
+            - generic [ref=f35e764] [cursor=pointer]:
+              - checkbox "Select Cough & Cold" [ref=f35e765]
+              - generic [ref=f35e766]:
+                - generic [ref=f35e767]: Cough & Cold
+                - generic [ref=f35e768]: "1"
+            - generic [ref=f35e770] [cursor=pointer]:
+              - checkbox "Select Immunity Booster" [ref=f35e771]
+              - generic [ref=f35e772]:
+                - generic [ref=f35e773]: Immunity Booster
+                - generic [ref=f35e774]: "1"
+            - generic [ref=f35e776] [cursor=pointer]:
+              - checkbox "Select Skin Care" [ref=f35e777]
+              - generic [ref=f35e778]:
+                - generic [ref=f35e779]: Skin Care
+                - generic [ref=f35e780]: "1"
+            - generic [ref=f35e782] [cursor=pointer]:
+              - checkbox "Select Weight Management" [ref=f35e783]
+              - generic [ref=f35e784]:
+                - generic [ref=f35e785]: Weight Management
+                - generic [ref=f35e786]: "1"
+            - generic [ref=f35e788] [cursor=pointer]:
+              - checkbox "Select Baby Care" [disabled] [ref=f35e789]
+              - generic [ref=f35e790]:
+                - generic [ref=f35e791]: Baby Care
+                - generic [ref=f35e792]: "0"
+            - generic [ref=f35e794] [cursor=pointer]:
+              - checkbox "Select Eye & Ear Care" [disabled] [ref=f35e795]
+              - generic [ref=f35e796]:
+                - generic [ref=f35e797]: Eye & Ear Care
+                - generic [ref=f35e798]: "0"
+        - generic [ref=f35e800]:
+          - heading "Age" [level=3] [ref=f35e801]
+          - generic [ref=f35e802]:
+            - generic [ref=f35e804] [cursor=pointer]:
+              - checkbox "Select All" [ref=f35e805]
+              - generic [ref=f35e806]:
+                - generic [ref=f35e807]: All
+                - generic [ref=f35e808]: "123"
+            - generic [ref=f35e810] [cursor=pointer]:
+              - checkbox "Select Child" [ref=f35e811]
+              - generic [ref=f35e812]:
+                - generic [ref=f35e813]: Child
+                - generic [ref=f35e814]: "4"
+        - generic [ref=f35e816]:
+          - heading "Country of origin" [level=3] [ref=f35e817]
+          - generic [ref=f35e818]:
+            - generic [ref=f35e820] [cursor=pointer]:
+              - checkbox "Select India" [ref=f35e821]
+              - generic [ref=f35e822]:
+                - generic [ref=f35e823]: India
+                - generic [ref=f35e824]: "86"
+            - generic [ref=f35e826] [cursor=pointer]:
+              - checkbox "Select China" [ref=f35e827]
+              - generic [ref=f35e828]:
+                - generic [ref=f35e829]: China
+                - generic [ref=f35e830]: "35"
+            - generic [ref=f35e832] [cursor=pointer]:
+              - checkbox "Select Germany" [ref=f35e833]
+              - generic [ref=f35e834]:
+                - generic [ref=f35e835]: Germany
+                - generic [ref=f35e836]: "3"
+            - generic [ref=f35e838] [cursor=pointer]:
+              - checkbox "Select Taiwan" [ref=f35e839]
+              - generic [ref=f35e840]:
+                - generic [ref=f35e841]: Taiwan
+                - generic [ref=f35e842]: "2"
+            - generic [ref=f35e844] [cursor=pointer]:
+              - checkbox "Select United states" [ref=f35e845]
+              - generic [ref=f35e846]:
+                - generic [ref=f35e847]: United states
+                - generic [ref=f35e848]: "1"
+            - generic [ref=f35e850] [cursor=pointer]:
+              - checkbox "Select Vietnam" [disabled] [ref=f35e851]
+              - generic [ref=f35e852]:
+                - generic [ref=f35e853]: Vietnam
+                - generic [ref=f35e854]: "0"
+      - generic [ref=f35e856]:
+        - generic [ref=f35e857]:
+          - generic [ref=f35e858]:
+            - link "Home" [ref=f35e859] [cursor=pointer]:
+              - /url: /
+            - img "right icon" [ref=f35e861]
+          - generic [ref=f35e862]: digital thermometer
+        - generic [ref=f35e864]:
+          - generic [ref=f35e865]:
+            - generic [ref=f35e866]: Search results for digital thermometer
+            - generic [ref=f35e867]: (34 results)
+          - button "Sort by" [ref=f35e871] [cursor=pointer]
+        - generic [ref=f35e877]:
+          - 'link "Digital Thermometer with One Touch Operation for Child and Adult | by Tata 1mg Digital Thermometer with One Touch Operation for Child and Adult | by Tata 1mg box of 1 unit 4 (1731) Discounted Price: ₹85 Original Price: ₹88 Discount Percentage: 3% off Activating the following buttons will update the product price." [ref=f35e879] [cursor=pointer]':
+            - /url: /otc/digital-thermometer-with-one-touch-operation-for-child-and-adult-by-tata-1mg-otc842569
+            - generic [ref=f35e880]:
+              - generic [ref=f35e881]:
+                - img "Digital Thermometer with One Touch Operation for Child and Adult | by Tata 1mg" [ref=f35e883]
+                - generic [ref=f35e884]:
+                  - generic [ref=f35e885]: Digital Thermometer with One Touch Operation for Child and Adult | by Tata 1mg
+                  - generic [ref=f35e886]: box of 1 unit
+                  - generic [ref=f35e888]:
+                    - generic [ref=f35e909]: "4"
+                    - generic [ref=f35e910]: (1731)
+                  - generic [ref=f35e912]:
+                    - generic [ref=f35e913]:
+                      - generic [ref=f35e914]: "Discounted Price:"
+                      - text: ₹85
+                    - generic [ref=f35e915]:
+                      - generic [ref=f35e916]: "Original Price:"
+                      - text: ₹88
+                    - generic [ref=f35e917]:
+                      - generic [ref=f35e918]: "Discount Percentage:"
+                      - text: 3% off
+              - generic "Activating the following buttons will update the product price." [ref=f35e921]:
+                - button [ref=f35e922]:
+                  - img "delete item" [ref=f35e923]
+                - generic [ref=f35e924]: "1"
+                - button [ref=f35e925]:
+                  - img "add quantity" [ref=f35e926]
+          - 'link "Flexible Tip Digital Thermometer with One Touch Operation for Child and Adult | by Tata 1mg Flexible Tip Digital Thermometer with One Touch Operation for Child and Adult | by Tata 1mg box of 1 unit 4 (1731) Discounted Price: ₹215 Original Price: ₹218 Discount Percentage: 1% off Add to cart" [ref=f35e928] [cursor=pointer]':
+            - /url: /otc/flexible-tip-digital-thermometer-with-one-touch-operation-for-child-and-adult-by-tata-1mg-otc900419
+            - generic [ref=f35e929]:
+              - generic [ref=f35e930]:
+                - img "Flexible Tip Digital Thermometer with One Touch Operation for Child and Adult | by Tata 1mg" [ref=f35e932]
+                - generic [ref=f35e933]:
+                  - generic [ref=f35e934]: Flexible Tip Digital Thermometer with One Touch Operation for Child and Adult | by Tata 1mg
+                  - generic [ref=f35e935]: box of 1 unit
+                  - generic [ref=f35e937]:
+                    - generic [ref=f35e958]: "4"
+                    - generic [ref=f35e959]: (1731)
+                  - generic [ref=f35e961]:
+                    - generic [ref=f35e962]:
+                      - generic [ref=f35e963]: "Discounted Price:"
+                      - text: ₹215
+                    - generic [ref=f35e964]:
+                      - generic [ref=f35e965]: "Original Price:"
+                      - text: ₹218
+                    - generic [ref=f35e966]:
+                      - generic [ref=f35e967]: "Discount Percentage:"
+                      - text: 1% off
+              - button "Add to cart" [ref=f35e971]
+          - 'link "Assure Digital Thermometer Ad Assure Digital Thermometer box of 1 unit Discounted Price: ₹187 Original Price: ₹250 Discount Percentage: 25% off Add to cart" [ref=f35e974] [cursor=pointer]':
+            - /url: /otc/assure-digital-thermometer-otc1076496
+            - generic [ref=f35e975]:
+              - generic [ref=f35e976]:
+                - generic [ref=f35e977]:
+                  - img "Assure Digital Thermometer" [ref=f35e978]
+                  - generic [ref=f35e979]: Ad
+                - generic [ref=f35e984]:
+                  - generic [ref=f35e985]: Assure Digital Thermometer
+                  - generic [ref=f35e986]: box of 1 unit
+                  - generic [ref=f35e988]:
+                    - generic [ref=f35e989]:
+                      - generic [ref=f35e990]: "Discounted Price:"
+                      - text: ₹187
+                    - generic [ref=f35e991]:
+                      - generic [ref=f35e992]: "Original Price:"
+                      - text: ₹250
+                    - generic [ref=f35e993]:
+                      - generic [ref=f35e994]: "Discount Percentage:"
+                      - text: 25% off
+              - button "Add to cart" [ref=f35e998]
+          - 'link "Dr Morepen MT 110 DIgital Thermometer Dr Morepen MT 110 DIgital Thermometer box of 1 unit 3.2 (51) Discounted Price: ₹106 Original Price: ₹150 Discount Percentage: 29% off Add to cart" [ref=f35e1001] [cursor=pointer]':
+            - /url: /otc/dr-morepen-mt-110-digital-thermometer-otc843141
+            - generic [ref=f35e1002]:
+              - generic [ref=f35e1003]:
+                - img "Dr Morepen MT 110 DIgital Thermometer" [ref=f35e1005]
+                - generic [ref=f35e1006]:
+                  - generic [ref=f35e1007]: Dr Morepen MT 110 DIgital Thermometer
+                  - generic [ref=f35e1008]: box of 1 unit
+                  - generic [ref=f35e1010]:
+                    - generic [ref=f35e1033]: "3.2"
+                    - generic [ref=f35e1034]: (51)
+                  - generic [ref=f35e1036]:
+                    - generic [ref=f35e1037]:
+                      - generic [ref=f35e1038]: "Discounted Price:"
+                      - text: ₹106
+                    - generic [ref=f35e1039]:
+                      - generic [ref=f35e1040]: "Original Price:"
+                      - text: ₹150
+                    - generic [ref=f35e1041]:
+                      - generic [ref=f35e1042]: "Discount Percentage:"
+                      - text: 29% off
+              - button "Add to cart" [ref=f35e1046]
+          - 'link "Assure Digital Thermometer Assure Digital Thermometer box of 1 unit Discounted Price: ₹187 Original Price: ₹250 Discount Percentage: 25% off Add to cart" [ref=f35e1049] [cursor=pointer]':
+            - /url: /otc/assure-digital-thermometer-otc1076496
+            - generic [ref=f35e1050]:
+              - generic [ref=f35e1051]:
+                - img "Assure Digital Thermometer" [ref=f35e1053]
+                - generic [ref=f35e1054]:
+                  - generic [ref=f35e1055]: Assure Digital Thermometer
+                  - generic [ref=f35e1056]: box of 1 unit
+                  - generic [ref=f35e1058]:
+                    - generic [ref=f35e1059]:
+                      - generic [ref=f35e1060]: "Discounted Price:"
+                      - text: ₹187
+                    - generic [ref=f35e1061]:
+                      - generic [ref=f35e1062]: "Original Price:"
+                      - text: ₹250
+                    - generic [ref=f35e1063]:
+                      - generic [ref=f35e1064]: "Discount Percentage:"
+                      - text: 25% off
+              - button "Add to cart" [ref=f35e1068]
+          - 'link "Romsons Probe Digital Thermometer Romsons Probe Digital Thermometer box of 1 unit Original Price: ₹162 Add to cart" [ref=f35e1071] [cursor=pointer]':
+            - /url: /otc/romsons-probe-digital-thermometer-otc807296
+            - generic [ref=f35e1072]:
+              - generic [ref=f35e1073]:
+                - img "Romsons Probe Digital Thermometer" [ref=f35e1075]
+                - generic [ref=f35e1076]:
+                  - generic [ref=f35e1077]: Romsons Probe Digital Thermometer
+                  - generic [ref=f35e1078]: box of 1 unit
+                  - generic [ref=f35e1081]:
+                    - generic [ref=f35e1082]: "Original Price:"
+                    - text: ₹162
+              - button "Add to cart" [ref=f35e1086]
+          - 'link "Assure Digital Thermometer Ad Assure Digital Thermometer combo pack of 2 units Discounted Price: ₹216 Original Price: ₹225 Discount Percentage: 4% off Add to cart" [ref=f35e1089] [cursor=pointer]':
+            - /url: /otc/assure-digital-thermometer-otc1076498
+            - generic [ref=f35e1090]:
+              - generic [ref=f35e1091]:
+                - generic [ref=f35e1092]:
+                  - img "Assure Digital Thermometer" [ref=f35e1093]
+                  - generic [ref=f35e1094]: Ad
+                - generic [ref=f35e1099]:
+                  - generic [ref=f35e1100]: Assure Digital Thermometer
+                  - generic [ref=f35e1101]: combo pack of 2 units
+                  - generic [ref=f35e1103]:
+                    - generic [ref=f35e1104]:
+                      - generic [ref=f35e1105]: "Discounted Price:"
+                      - text: ₹216
+                    - generic [ref=f35e1106]:
+                      - generic [ref=f35e1107]: "Original Price:"
+                      - text: ₹225
+                    - generic [ref=f35e1108]:
+                      - generic [ref=f35e1109]: "Discount Percentage:"
+                      - text: 4% off
+              - button "Add to cart" [ref=f35e1113]
+          - 'link "Assure Digital Thermometer Assure Digital Thermometer combo pack of 2 units Discounted Price: ₹216 Original Price: ₹225 Discount Percentage: 4% off Add to cart" [ref=f35e1116] [cursor=pointer]':
+            - /url: /otc/assure-digital-thermometer-otc1076498
+            - generic [ref=f35e1117]:
+              - generic [ref=f35e1118]:
+                - img "Assure Digital Thermometer" [ref=f35e1120]
+                - generic [ref=f35e1121]:
+                  - generic [ref=f35e1122]: Assure Digital Thermometer
+                  - generic [ref=f35e1123]: combo pack of 2 units
+                  - generic [ref=f35e1125]:
+                    - generic [ref=f35e1126]:
+                      - generic [ref=f35e1127]: "Discounted Price:"
+                      - text: ₹216
+                    - generic [ref=f35e1128]:
+                      - generic [ref=f35e1129]: "Original Price:"
+                      - text: ₹225
+                    - generic [ref=f35e1130]:
+                      - generic [ref=f35e1131]: "Discount Percentage:"
+                      - text: 4% off
+              - button "Add to cart" [ref=f35e1135]
+          - 'link "Carent DMT4326 Waterproof Premium Digital Flexible Thermometer Green Carent DMT4326 Waterproof Premium Digital Flexible Thermometer Green box of 1 unit 4 (56) Discounted Price: ₹392 Original Price: ₹522.3 Discount Percentage: 25% off Add to cart" [ref=f35e1138] [cursor=pointer]':
+            - /url: /otc/carent-dmt4326-waterproof-premium-digital-flexible-thermometer-green-otc602489
+            - generic [ref=f35e1139]:
+              - generic [ref=f35e1140]:
+                - img "Carent DMT4326 Waterproof Premium Digital Flexible Thermometer Green" [ref=f35e1142]
+                - generic [ref=f35e1143]:
+                  - generic [ref=f35e1144]: Carent DMT4326 Waterproof Premium Digital Flexible Thermometer Green
+                  - generic [ref=f35e1145]: box of 1 unit
+                  - generic [ref=f35e1147]:
+                    - generic [ref=f35e1168]: "4"
+                    - generic [ref=f35e1169]: (56)
+                  - generic [ref=f35e1171]:
+                    - generic [ref=f35e1172]:
+                      - generic [ref=f35e1173]: "Discounted Price:"
+                      - text: ₹392
+                    - generic [ref=f35e1174]:
+                      - generic [ref=f35e1175]: "Original Price:"
+                      - text: ₹522.3
+                    - generic [ref=f35e1176]:
+                      - generic [ref=f35e1177]: "Discount Percentage:"
+                      - text: 25% off
+              - button "Add to cart" [ref=f35e1181]
+          - 'link "BPL Medical Technologies Accudigit DT-04 Digital Thermometer BPL Medical Technologies Accudigit DT-04 Digital Thermometer box of 1 unit Discounted Price: ₹117 Original Price: ₹169 Discount Percentage: 31% off Add to cart" [ref=f35e1184] [cursor=pointer]':
+            - /url: /otc/bpl-medical-technologies-accudigit-dt-04-digital-thermometer-otc913193
+            - generic [ref=f35e1185]:
+              - generic [ref=f35e1186]:
+                - generic [ref=f35e1187]:
+                  - img "BPL Medical Technologies Accudigit DT-04 Digital Thermometer"
+                - generic [ref=f35e1188]:
+                  - generic [ref=f35e1189]: BPL Medical Technologies Accudigit DT-04 Digital Thermometer
+                  - generic [ref=f35e1190]: box of 1 unit
+                  - generic [ref=f35e1192]:
+                    - generic [ref=f35e1193]:
+                      - generic [ref=f35e1194]: "Discounted Price:"
+                      - text: ₹117
+                    - generic [ref=f35e1195]:
+                      - generic [ref=f35e1196]: "Original Price:"
+                      - text: ₹169
+                    - generic [ref=f35e1197]:
+                      - generic [ref=f35e1198]: "Discount Percentage:"
+                      - text: 31% off
+              - button "Add to cart" [ref=f35e1202]
+          - 'link "AccuSure MT 1027 Digital Thermometer AccuSure MT 1027 Digital Thermometer box of 1 unit 3.6 (22) Discounted Price: ₹167 Original Price: ₹183.3 Discount Percentage: 9% off Minimum order quantity: 2 Add to cart" [ref=f35e1205] [cursor=pointer]':
+            - /url: /otc/accusure-mt-1027-digital-thermometer-otc580186
+            - generic [ref=f35e1206]:
+              - generic [ref=f35e1207]:
+                - generic [ref=f35e1208]:
+                  - img "AccuSure MT 1027 Digital Thermometer"
+                - generic [ref=f35e1209]:
+                  - generic [ref=f35e1210]: AccuSure MT 1027 Digital Thermometer
+                  - generic [ref=f35e1211]: box of 1 unit
+                  - generic [ref=f35e1213]:
+                    - generic [ref=f35e1236]: "3.6"
+                    - generic [ref=f35e1237]: (22)
+                  - generic [ref=f35e1239]:
+                    - generic [ref=f35e1240]:
+                      - generic [ref=f35e1241]: "Discounted Price:"
+                      - text: ₹167
+                    - generic [ref=f35e1242]:
+                      - generic [ref=f35e1243]: "Original Price:"
+                      - text: ₹183.3
+                    - generic [ref=f35e1244]:
+                      - generic [ref=f35e1245]: "Discount Percentage:"
+                      - text: 9% off
+              - generic [ref=f35e1246]: "Minimum order quantity: 2"
+              - button "Add to cart" [ref=f35e1252]
+          - 'link "Combo Pack of Tata 1mg Vitamin C with Vitamin D3, Zinc and Amla Extract Chewable Veg Tablet, Supports Immunity (30) & Tata 1mg Digital Thermometer Combo Pack of Tata 1mg Vitamin C with Vitamin D3, Zinc and Amla Extract Chewable Veg Tablet, Supports Immunity (30) & Tata 1mg Digital Thermometer combo pack of 2 packs 4.1 (3271) Discounted Price: ₹216 Original Price: ₹243 Discount Percentage: 11% off Add to cart" [ref=f35e1255] [cursor=pointer]':
+            - /url: /otc/combo-pack-of-tata-1mg-vitamin-c-with-vitamin-d3-zinc-and-amla-extract-chewable-veg-tablet-supports-immunity-30-tata-1mg-digital-thermometer-otc857630
+            - generic [ref=f35e1256]:
+              - generic [ref=f35e1257]:
+                - generic [ref=f35e1258]:
+                  - img "Combo Pack of Tata 1mg Vitamin C with Vitamin D3, Zinc and Amla Extract Chewable Veg Tablet, Supports Immunity (30) & Tata 1mg Digital Thermometer"
+                - generic [ref=f35e1259]:
+                  - generic [ref=f35e1260]: Combo Pack of Tata 1mg Vitamin C with Vitamin D3, Zinc and Amla Extract Chewable Veg Tablet, Supports Immunity (30) & Tata 1mg Digital Thermometer
+                  - generic [ref=f35e1261]: combo pack of 2 packs
+                  - generic [ref=f35e1263]:
+                    - generic [ref=f35e1286]: "4.1"
+                    - generic [ref=f35e1287]: (3271)
+                  - generic [ref=f35e1289]:
+                    - generic [ref=f35e1290]:
+                      - generic [ref=f35e1291]: "Discounted Price:"
+                      - text: ₹216
+                    - generic [ref=f35e1292]:
+                      - generic [ref=f35e1293]: "Original Price:"
+                      - text: ₹243
+                    - generic [ref=f35e1294]:
+                      - generic [ref=f35e1295]: "Discount Percentage:"
+                      - text: 11% off
+              - button "Add to cart" [ref=f35e1299]
+          - 'link "Shikon Digital Thermometer Shikon Digital Thermometer box of 1 unit Discounted Price: ₹170 Original Price: ₹175 Discount Percentage: 3% off Add to cart" [ref=f35e1302] [cursor=pointer]':
+            - /url: /otc/shikon-digital-thermometer-otc803551
+            - generic [ref=f35e1303]:
+              - generic [ref=f35e1304]:
+                - generic [ref=f35e1305]:
+                  - img "Shikon Digital Thermometer"
+                - generic [ref=f35e1306]:
+                  - generic [ref=f35e1307]: Shikon Digital Thermometer
+                  - generic [ref=f35e1308]: box of 1 unit
+                  - generic [ref=f35e1310]:
+                    - generic [ref=f35e1311]:
+                      - generic [ref=f35e1312]: "Discounted Price:"
+                      - text: ₹170
+                    - generic [ref=f35e1313]:
+                      - generic [ref=f35e1314]: "Original Price:"
+                      - text: ₹175
+                    - generic [ref=f35e1315]:
+                      - generic [ref=f35e1316]: "Discount Percentage:"
+                      - text: 3% off
+              - button "Add to cart" [ref=f35e1320]
+          - 'link "Control D Digital Thermometer Control D Digital Thermometer packet of 1 unit 3.2 (22) Discounted Price: ₹179 Original Price: ₹219 Discount Percentage: 18% off Add to cart" [ref=f35e1323] [cursor=pointer]':
+            - /url: /otc/control-d-digital-thermometer-otc555921
+            - generic [ref=f35e1324]:
+              - generic [ref=f35e1325]:
+                - generic [ref=f35e1326]:
+                  - img "Control D Digital Thermometer"
+                - generic [ref=f35e1327]:
+                  - generic [ref=f35e1328]: Control D Digital Thermometer
+                  - generic [ref=f35e1329]: packet of 1 unit
+                  - generic [ref=f35e1331]:
+                    - generic [ref=f35e1354]: "3.2"
+                    - generic [ref=f35e1355]: (22)
+                  - generic [ref=f35e1357]:
+                    - generic [ref=f35e1358]:
+                      - generic [ref=f35e1359]: "Discounted Price:"
+                      - text: ₹179
+                    - generic [ref=f35e1360]:
+                      - generic [ref=f35e1361]: "Original Price:"
+                      - text: ₹219
+                    - generic [ref=f35e1362]:
+                      - generic [ref=f35e1363]: "Discount Percentage:"
+                      - text: 18% off
+              - button "Add to cart" [ref=f35e1367]
+          - 'link "Bos Medicare Surgical Digital Thermometer Bos Medicare Surgical Digital Thermometer box of 1 unit Discounted Price: ₹206 Original Price: ₹210.94 Discount Percentage: 2% off Add to cart" [ref=f35e1370] [cursor=pointer]':
+            - /url: /otc/bos-medicare-surgical-digital-thermometer-otc873015
+            - generic [ref=f35e1371]:
+              - generic [ref=f35e1372]:
+                - generic [ref=f35e1373]:
+                  - img "Bos Medicare Surgical Digital Thermometer"
+                - generic [ref=f35e1374]:
+                  - generic [ref=f35e1375]: Bos Medicare Surgical Digital Thermometer
+                  - generic [ref=f35e1376]: box of 1 unit
+                  - generic [ref=f35e1378]:
+                    - generic [ref=f35e1379]:
+                      - generic [ref=f35e1380]: "Discounted Price:"
+                      - text: ₹206
+                    - generic [ref=f35e1381]:
+                      - generic [ref=f35e1382]: "Original Price:"
+                      - text: ₹210.94
+                    - generic [ref=f35e1383]:
+                      - generic [ref=f35e1384]: "Discount Percentage:"
+                      - text: 2% off
+              - button "Add to cart" [ref=f35e1388]
+          - 'link "Dr. Odin DMT 101 Digital Thermometer Dr. Odin DMT 101 Digital Thermometer combo pack of 2 units Original Price: ₹330 Add to cart" [ref=f35e1391] [cursor=pointer]':
+            - /url: /otc/dr.-odin-dmt-101-digital-thermometer-otc1003126
+            - generic [ref=f35e1392]:
+              - generic [ref=f35e1393]:
+                - generic [ref=f35e1394]:
+                  - img "Dr. Odin DMT 101 Digital Thermometer"
+                - generic [ref=f35e1395]:
+                  - generic [ref=f35e1396]: Dr. Odin DMT 101 Digital Thermometer
+                  - generic [ref=f35e1397]: combo pack of 2 units
+                  - generic [ref=f35e1400]:
+                    - generic [ref=f35e1401]: "Original Price:"
+                    - text: ₹330
+              - button "Add to cart" [ref=f35e1405]
+          - 'link "Sahyog Wellness Digital Thermometer Sahyog Wellness Digital Thermometer box of 1 unit 3.5 (24) Discounted Price: ₹177 Original Price: ₹188.64 Discount Percentage: 6% off Add to cart" [ref=f35e1408] [cursor=pointer]':
+            - /url: /otc/sahyog-wellness-digital-thermometer-otc549087
+            - generic [ref=f35e1409]:
+              - generic [ref=f35e1410]:
+                - generic [ref=f35e1411]:
+                  - img "Sahyog Wellness Digital Thermometer"
+                - generic [ref=f35e1412]:
+                  - generic [ref=f35e1413]: Sahyog Wellness Digital Thermometer
+                  - generic [ref=f35e1414]: box of 1 unit
+                  - generic [ref=f35e1416]:
+                    - generic [ref=f35e1439]: "3.5"
+                    - generic [ref=f35e1440]: (24)
+                  - generic [ref=f35e1442]:
+                    - generic [ref=f35e1443]:
+                      - generic [ref=f35e1444]: "Discounted Price:"
+                      - text: ₹177
+                    - generic [ref=f35e1445]:
+                      - generic [ref=f35e1446]: "Original Price:"
+                      - text: ₹188.64
+                    - generic [ref=f35e1447]:
+                      - generic [ref=f35e1448]: "Discount Percentage:"
+                      - text: 6% off
+              - button "Add to cart" [ref=f35e1452]
+          - 'link "Dr. Odin ODT 101 Digital Thermometer White & Blue Dr. Odin ODT 101 Digital Thermometer White & Blue combo pack of 2 units Original Price: ₹330 Add to cart" [ref=f35e1455] [cursor=pointer]':
+            - /url: /otc/dr.-odin-odt-101-digital-thermometer-white-blue-otc1090854
+            - generic [ref=f35e1456]:
+              - generic [ref=f35e1457]:
+                - generic [ref=f35e1458]:
+                  - img "Dr. Odin ODT 101 Digital Thermometer White & Blue"
+                - generic [ref=f35e1459]:
+                  - generic [ref=f35e1460]: Dr. Odin ODT 101 Digital Thermometer White & Blue
+                  - generic [ref=f35e1461]: combo pack of 2 units
+                  - generic [ref=f35e1464]:
+                    - generic [ref=f35e1465]: "Original Price:"
+                    - text: ₹330
+              - button "Add to cart" [ref=f35e1469]
+          - 'link "Carent DMT437 Waterproof Instant Flexible Digital Thermometer for Kids Frog Carent DMT437 Waterproof Instant Flexible Digital Thermometer for Kids Frog box of 1 unit Discounted Price: ₹399 Original Price: ₹499 Discount Percentage: 20% off Add to cart" [ref=f35e1472] [cursor=pointer]':
+            - /url: /otc/carent-dmt437-waterproof-instant-flexible-digital-thermometer-for-kids-frog-otc602494
+            - generic [ref=f35e1473]:
+              - generic [ref=f35e1474]:
+                - generic [ref=f35e1475]:
+                  - img "Carent DMT437 Waterproof Instant Flexible Digital Thermometer for Kids Frog"
+                - generic [ref=f35e1476]:
+                  - generic [ref=f35e1477]: Carent DMT437 Waterproof Instant Flexible Digital Thermometer for Kids Frog
+                  - generic [ref=f35e1478]: box of 1 unit
+                  - generic [ref=f35e1480]:
+                    - generic [ref=f35e1481]:
+                      - generic [ref=f35e1482]: "Discounted Price:"
+                      - text: ₹399
+                    - generic [ref=f35e1483]:
+                      - generic [ref=f35e1484]: "Original Price:"
+                      - text: ₹499
+                    - generic [ref=f35e1485]:
+                      - generic [ref=f35e1486]: "Discount Percentage:"
+                      - text: 20% off
+              - button "Add to cart" [ref=f35e1490]
+          - 'link "Control D CD01 Digital Thermometer Control D CD01 Digital Thermometer box of 1 unit Discounted Price: ₹179 Original Price: ₹219 Discount Percentage: 18% off Add to cart" [ref=f35e1493] [cursor=pointer]':
+            - /url: /otc/control-d-cd01-digital-thermometer-otc793971
+            - generic [ref=f35e1494]:
+              - generic [ref=f35e1495]:
+                - generic [ref=f35e1496]:
+                  - img "Control D CD01 Digital Thermometer"
+                - generic [ref=f35e1497]:
+                  - generic [ref=f35e1498]: Control D CD01 Digital Thermometer
+                  - generic [ref=f35e1499]: box of 1 unit
+                  - generic [ref=f35e1501]:
+                    - generic [ref=f35e1502]:
+                      - generic [ref=f35e1503]: "Discounted Price:"
+                      - text: ₹179
+                    - generic [ref=f35e1504]:
+                      - generic [ref=f35e1505]: "Original Price:"
+                      - text: ₹219
+                    - generic [ref=f35e1506]:
+                      - generic [ref=f35e1507]: "Discount Percentage:"
+                      - text: 18% off
+              - button "Add to cart" [ref=f35e1511]
+          - 'link "Dr. Odin ODT 311 Digital Thermometer White & Blue Dr. Odin ODT 311 Digital Thermometer White & Blue combo pack of 2 units Original Price: ₹300 Add to cart" [ref=f35e1514] [cursor=pointer]':
+            - /url: /otc/dr.-odin-odt-311-digital-thermometer-white-blue-otc1090874
+            - generic [ref=f35e1515]:
+              - generic [ref=f35e1516]:
+                - generic [ref=f35e1517]:
+                  - img "Dr. Odin ODT 311 Digital Thermometer White & Blue"
+                - generic [ref=f35e1518]:
+                  - generic [ref=f35e1519]: Dr. Odin ODT 311 Digital Thermometer White & Blue
+                  - generic [ref=f35e1520]: combo pack of 2 units
+                  - generic [ref=f35e1523]:
+                    - generic [ref=f35e1524]: "Original Price:"
+                    - text: ₹300
+              - button "Add to cart" [ref=f35e1528]
+          - 'link "Dr. Odin ODT 311 Digital Thermometer White & Blue Dr. Odin ODT 311 Digital Thermometer White & Blue combo pack of 3 units Original Price: ₹450 Add to cart" [ref=f35e1531] [cursor=pointer]':
+            - /url: /otc/dr.-odin-odt-311-digital-thermometer-white-blue-otc1090877
+            - generic [ref=f35e1532]:
+              - generic [ref=f35e1533]:
+                - generic [ref=f35e1534]:
+                  - img "Dr. Odin ODT 311 Digital Thermometer White & Blue"
+                - generic [ref=f35e1535]:
+                  - generic [ref=f35e1536]: Dr. Odin ODT 311 Digital Thermometer White & Blue
+                  - generic [ref=f35e1537]: combo pack of 3 units
+                  - generic [ref=f35e1540]:
+                    - generic [ref=f35e1541]: "Original Price:"
+                    - text: ₹450
+              - button "Add to cart" [ref=f35e1545]
+          - 'link "MCP Healthcare Digital Thermometer MCP Healthcare Digital Thermometer box of 1 unit 2.5 (11) Discounted Price: ₹202 Original Price: ₹222.46 Discount Percentage: 9% off Add to cart" [ref=f35e1548] [cursor=pointer]':
+            - /url: /otc/mcp-healthcare-digital-thermometer-otc537842
+            - generic [ref=f35e1549]:
+              - generic [ref=f35e1550]:
+                - generic [ref=f35e1551]:
+                  - img "MCP Healthcare Digital Thermometer"
+                - generic [ref=f35e1552]:
+                  - generic [ref=f35e1553]: MCP Healthcare Digital Thermometer
+                  - generic [ref=f35e1554]: box of 1 unit
+                  - generic [ref=f35e1556]:
+                    - generic [ref=f35e1579]: "2.5"
+                    - generic [ref=f35e1580]: (11)
+                  - generic [ref=f35e1582]:
+                    - generic [ref=f35e1583]:
+                      - generic [ref=f35e1584]: "Discounted Price:"
+                      - text: ₹202
+                    - generic [ref=f35e1585]:
+                      - generic [ref=f35e1586]: "Original Price:"
+                      - text: ₹222.46
+                    - generic [ref=f35e1587]:
+                      - generic [ref=f35e1588]: "Discount Percentage:"
+                      - text: 9% off
+              - button "Add to cart" [ref=f35e1592]
+          - 'link "Dr. Odin DMT 4333 Digital Thermometer Blue Dr. Odin DMT 4333 Digital Thermometer Blue combo pack of 2 units Original Price: ₹420 Add to cart" [ref=f35e1595] [cursor=pointer]':
+            - /url: /otc/dr.-odin-dmt-4333-digital-thermometer-blue-otc1003147
+            - generic [ref=f35e1596]:
+              - generic [ref=f35e1597]:
+                - generic [ref=f35e1598]:
+                  - img "Dr. Odin DMT 4333 Digital Thermometer Blue"
+                - generic [ref=f35e1599]:
+                  - generic [ref=f35e1600]: Dr. Odin DMT 4333 Digital Thermometer Blue
+                  - generic [ref=f35e1601]: combo pack of 2 units
+                  - generic [ref=f35e1604]:
+                    - generic [ref=f35e1605]: "Original Price:"
+                    - text: ₹420
+              - button "Add to cart" [ref=f35e1609]
+          - 'link "Dr. Odin DMT 101 Digital Thermometer Dr. Odin DMT 101 Digital Thermometer combo pack of 3 units Original Price: ₹495 Add to cart" [ref=f35e1612] [cursor=pointer]':
+            - /url: /otc/dr.-odin-dmt-101-digital-thermometer-otc1003127
+            - generic [ref=f35e1613]:
+              - generic [ref=f35e1614]:
+                - generic [ref=f35e1615]:
+                  - img "Dr. Odin DMT 101 Digital Thermometer"
+                - generic [ref=f35e1616]:
+                  - generic [ref=f35e1617]: Dr. Odin DMT 101 Digital Thermometer
+                  - generic [ref=f35e1618]: combo pack of 3 units
+                  - generic [ref=f35e1621]:
+                    - generic [ref=f35e1622]: "Original Price:"
+                    - text: ₹495
+              - button "Add to cart" [ref=f35e1626]
+          - 'link "Dr. Odin DMT 4333 Digital Thermometer Blue Dr. Odin DMT 4333 Digital Thermometer Blue combo pack of 3 units Original Price: ₹630 Add to cart" [ref=f35e1629] [cursor=pointer]':
+            - /url: /otc/dr.-odin-dmt-4333-digital-thermometer-blue-otc1003148
+            - generic [ref=f35e1630]:
+              - generic [ref=f35e1631]:
+                - generic [ref=f35e1632]:
+                  - img "Dr. Odin DMT 4333 Digital Thermometer Blue"
+                - generic [ref=f35e1633]:
+                  - generic [ref=f35e1634]: Dr. Odin DMT 4333 Digital Thermometer Blue
+                  - generic [ref=f35e1635]: combo pack of 3 units
+                  - generic [ref=f35e1638]:
+                    - generic [ref=f35e1639]: "Original Price:"
+                    - text: ₹630
+              - button "Add to cart" [ref=f35e1643]
+          - 'link "Dr. Odin ODT 101 Digital Thermometer White & Blue Dr. Odin ODT 101 Digital Thermometer White & Blue combo pack of 3 units Original Price: ₹495 Add to cart" [ref=f35e1646] [cursor=pointer]':
+            - /url: /otc/dr.-odin-odt-101-digital-thermometer-white-blue-otc1090865
+            - generic [ref=f35e1647]:
+              - generic [ref=f35e1648]:
+                - generic [ref=f35e1649]:
+                  - img "Dr. Odin ODT 101 Digital Thermometer White & Blue"
+                - generic [ref=f35e1650]:
+                  - generic [ref=f35e1651]: Dr. Odin ODT 101 Digital Thermometer White & Blue
+                  - generic [ref=f35e1652]: combo pack of 3 units
+                  - generic [ref=f35e1655]:
+                    - generic [ref=f35e1656]: "Original Price:"
+                    - text: ₹495
+              - button "Add to cart" [ref=f35e1660]
+          - 'link "Shikon SK-033P Pen Style Digital Thermometer Shikon SK-033P Pen Style Digital Thermometer box of 1 unit Original Price: ₹175 Add to cart" [ref=f35e1663] [cursor=pointer]':
+            - /url: /otc/shikon-sk-033p-pen-style-digital-thermometer-otc1128133
+            - generic [ref=f35e1664]:
+              - generic [ref=f35e1665]:
+                - generic [ref=f35e1666]:
+                  - img "Shikon SK-033P Pen Style Digital Thermometer"
+                - generic [ref=f35e1667]:
+                  - generic [ref=f35e1668]: Shikon SK-033P Pen Style Digital Thermometer
+                  - generic [ref=f35e1669]: box of 1 unit
+                  - generic [ref=f35e1672]:
+                    - generic [ref=f35e1673]: "Original Price:"
+                    - text: ₹175
+              - button "Add to cart" [ref=f35e1677]
+          - 'link "Dr Amgenic Digital Clinical Thermometer Dr Amgenic Digital Clinical Thermometer box of 1 unit Discounted Price: ₹171 Original Price: ₹218.01 Discount Percentage: 22% off Add to cart" [ref=f35e1680] [cursor=pointer]':
+            - /url: /otc/dr-amgenic-digital-clinical-thermometer-otc808352
+            - generic [ref=f35e1681]:
+              - generic [ref=f35e1682]:
+                - generic [ref=f35e1683]:
+                  - img "Dr Amgenic Digital Clinical Thermometer"
+                - generic [ref=f35e1684]:
+                  - generic [ref=f35e1685]: Dr Amgenic Digital Clinical Thermometer
+                  - generic [ref=f35e1686]: box of 1 unit
+                  - generic [ref=f35e1688]:
+                    - generic [ref=f35e1689]:
+                      - generic [ref=f35e1690]: "Discounted Price:"
+                      - text: ₹171
+                    - generic [ref=f35e1691]:
+                      - generic [ref=f35e1692]: "Original Price:"
+                      - text: ₹218.01
+                    - generic [ref=f35e1693]:
+                      - generic [ref=f35e1694]: "Discount Percentage:"
+                      - text: 22% off
+              - button "Add to cart" [ref=f35e1698]
+          - 'link "Makers MK8240A Digital Non-Contact Infra Red Thermometer Makers MK8240A Digital Non-Contact Infra Red Thermometer box of 1 unit Discounted Price: ₹5249 Original Price: ₹8897.42 Discount Percentage: 41% off Add to cart" [ref=f35e1701] [cursor=pointer]':
+            - /url: /otc/makers-mk8240a-digital-non-contact-infra-red-thermometer-otc601534
+            - generic [ref=f35e1702]:
+              - generic [ref=f35e1703]:
+                - generic [ref=f35e1704]:
+                  - img "Makers MK8240A Digital Non-Contact Infra Red Thermometer"
+                - generic [ref=f35e1705]:
+                  - generic [ref=f35e1706]: Makers MK8240A Digital Non-Contact Infra Red Thermometer
+                  - generic [ref=f35e1707]: box of 1 unit
+                  - generic [ref=f35e1709]:
+                    - generic [ref=f35e1710]:
+                      - generic [ref=f35e1711]: "Discounted Price:"
+                      - text: ₹5249
+                    - generic [ref=f35e1712]:
+                      - generic [ref=f35e1713]: "Original Price:"
+                      - text: ₹8897.42
+                    - generic [ref=f35e1714]:
+                      - generic [ref=f35e1715]: "Discount Percentage:"
+                      - text: 41% off
+              - button "Add to cart" [ref=f35e1719]
+          - 'link "Omron MC-246 Thermometer Bestseller Omron MC-246 Thermometer packet of 1 unit 4 (1015) Discounted Price: ₹239 Original Price: ₹266 Discount Percentage: 10% off Add to cart" [ref=f35e1722] [cursor=pointer]':
+            - /url: /otc/omron-mc-246-thermometer-otc342998
+            - generic [ref=f35e1723]:
+              - generic [ref=f35e1724]:
+                - generic [ref=f35e1725]:
+                  - img "Omron MC-246 Thermometer"
+                  - generic [ref=f35e1726]: Bestseller
+                - generic [ref=f35e1731]:
+                  - generic [ref=f35e1732]: Omron MC-246 Thermometer
+                  - generic [ref=f35e1733]: packet of 1 unit
+                  - generic [ref=f35e1735]:
+                    - generic [ref=f35e1756]: "4"
+                    - generic [ref=f35e1757]: (1015)
+                  - generic [ref=f35e1759]:
+                    - generic [ref=f35e1760]:
+                      - generic [ref=f35e1761]: "Discounted Price:"
+                      - text: ₹239
+                    - generic [ref=f35e1762]:
+                      - generic [ref=f35e1763]: "Original Price:"
+                      - text: ₹266
+                    - generic [ref=f35e1764]:
+                      - generic [ref=f35e1765]: "Discount Percentage:"
+                      - text: 10% off
+              - button "Add to cart" [ref=f35e1769]
+          - 'link "First Aid Kit | Compact Medical Kit for Home & Travel Use with Waterproof Carry Pouch | by Tata 1mg First Aid Kit | Compact Medical Kit for Home & Travel Use with Waterproof Carry Pouch | by Tata 1mg box of 1 kit 4.3 (71) Discounted Price: ₹979 Original Price: ₹1125 Discount Percentage: 13% off Add to cart" [ref=f35e1772] [cursor=pointer]':
+            - /url: /otc/first-aid-kit-compact-medical-kit-for-home-travel-use-with-waterproof-carry-pouch-by-tata-1mg-otc981369
+            - generic [ref=f35e1773]:
+              - generic [ref=f35e1774]:
+                - generic [ref=f35e1775]:
+                  - img "First Aid Kit | Compact Medical Kit for Home & Travel Use with Waterproof Carry Pouch | by Tata 1mg"
+                - generic [ref=f35e1776]:
+                  - generic [ref=f35e1777]: First Aid Kit | Compact Medical Kit for Home & Travel Use with Waterproof Carry Pouch | by Tata 1mg
+                  - generic [ref=f35e1778]: box of 1 kit
+                  - generic [ref=f35e1780]:
+                    - generic [ref=f35e1803]: "4.3"
+                    - generic [ref=f35e1804]: (71)
+                  - generic [ref=f35e1806]:
+                    - generic [ref=f35e1807]:
+                      - generic [ref=f35e1808]: "Discounted Price:"
+                      - text: ₹979
+                    - generic [ref=f35e1809]:
+                      - generic [ref=f35e1810]: "Original Price:"
+                      - text: ₹1125
+                    - generic [ref=f35e1811]:
+                      - generic [ref=f35e1812]: "Discount Percentage:"
+                      - text: 13% off
+              - button "Add to cart" [ref=f35e1816]
+          - 'link "Dolo Fevometer Digital Thermometer Dolo Fevometer Digital Thermometer box of 1 unit Discounted Price: ₹213 Original Price: ₹221.5 Discount Percentage: 4% off VIEW SIMILAR PRODUCTS" [ref=f35e1819] [cursor=pointer]':
+            - /url: /otc/dolo-fevometer-digital-thermometer-otc995080
+            - generic [ref=f35e1820]:
+              - generic [ref=f35e1821]:
+                - generic [ref=f35e1822]:
+                  - img "Dolo Fevometer Digital Thermometer"
+                - generic [ref=f35e1823]:
+                  - generic [ref=f35e1824]: Dolo Fevometer Digital Thermometer
+                  - generic [ref=f35e1825]: box of 1 unit
+                  - generic [ref=f35e1827]:
+                    - generic [ref=f35e1828]:
+                      - generic [ref=f35e1829]: "Discounted Price:"
+                      - text: ₹213
+                    - generic [ref=f35e1830]:
+                      - generic [ref=f35e1831]: "Original Price:"
+                      - text: ₹221.5
+                    - generic [ref=f35e1832]:
+                      - generic [ref=f35e1833]: "Discount Percentage:"
+                      - text: 4% off
+              - button "VIEW SIMILAR PRODUCTS" [ref=f35e1835]
+          - 'link "Carent PT 111A Flexible Waterproof Digital Thermometer Carent PT 111A Flexible Waterproof Digital Thermometer box of 1 unit Discounted Price: ₹221 Original Price: ₹240.25 Discount Percentage: 8% off VIEW SIMILAR PRODUCTS" [ref=f35e1838] [cursor=pointer]':
+            - /url: /otc/carent-pt-111a-flexible-waterproof-digital-thermometer-otc629996
+            - generic [ref=f35e1839]:
+              - generic [ref=f35e1840]:
+                - generic [ref=f35e1841]:
+                  - img "Carent PT 111A Flexible Waterproof Digital Thermometer"
+                - generic [ref=f35e1842]:
+                  - generic [ref=f35e1843]: Carent PT 111A Flexible Waterproof Digital Thermometer
+                  - generic [ref=f35e1844]: box of 1 unit
+                  - generic [ref=f35e1846]:
+                    - generic [ref=f35e1847]:
+                      - generic [ref=f35e1848]: "Discounted Price:"
+                      - text: ₹221
+                    - generic [ref=f35e1849]:
+                      - generic [ref=f35e1850]: "Original Price:"
+                      - text: ₹240.25
+                    - generic [ref=f35e1851]:
+                      - generic [ref=f35e1852]: "Discount Percentage:"
+                      - text: 8% off
+              - button "VIEW SIMILAR PRODUCTS" [ref=f35e1854]
+  - generic [ref=f35e1856]:
+    - generic [ref=f35e1858]:
+      - generic [ref=f35e1859]: India’s largest healthcare platform
+      - generic [ref=f35e1860]:
+        - generic [ref=f35e1861]:
+          - generic [ref=f35e1862]:
+            - generic [ref=f35e1863]: 260m+
+            - generic [ref=f35e1864]: Visitors
+          - img "order stats" [ref=f35e1866]
+        - generic [ref=f35e1867]:
+          - generic [ref=f35e1868]:
+            - generic [ref=f35e1869]: 31m+
+            - generic [ref=f35e1870]: Orders Delivered
+          - img "order stats" [ref=f35e1872]
+        - generic [ref=f35e1873]:
+          - generic [ref=f35e1874]:
+            - generic [ref=f35e1875]: 1800+
+            - generic [ref=f35e1876]: Cities
+          - img "order stats" [ref=f35e1878]
+    - generic [ref=f35e1879]:
+      - generic [ref=f35e1880]:
+        - generic [ref=f35e1881]:
+          - generic [ref=f35e1882]: Know Us
+          - generic [ref=f35e1883]:
+            - link "About Us" [ref=f35e1884] [cursor=pointer]:
+              - /url: /aboutUs
+            - link "Contact Us" [ref=f35e1886] [cursor=pointer]:
+              - /url: /contactUs
+            - link "Press Coverage" [ref=f35e1888] [cursor=pointer]:
+              - /url: /press-coverage
+            - link "Careers" [ref=f35e1890] [cursor=pointer]:
+              - /url: /jobs
+            - link "Trust, Safety and Transparency" [ref=f35e1892] [cursor=pointer]:
+              - /url: /trust-transparency
+            - link "Business Partnership" [ref=f35e1894] [cursor=pointer]:
+              - /url: https://partners.1mg.com
+            - link "Become a Health Partner" [ref=f35e1896] [cursor=pointer]:
+              - /url: /healthpartner
+            - link "Corporate Governance" [ref=f35e1898] [cursor=pointer]:
+              - /url: /corporategovernance
+        - generic [ref=f35e1900]:
+          - generic [ref=f35e1901]: Our Policies
+          - generic [ref=f35e1902]:
+            - link "Privacy Policy" [ref=f35e1903] [cursor=pointer]:
+              - /url: /PrivacyPolicy
+            - link "Terms and Conditions" [ref=f35e1905] [cursor=pointer]:
+              - /url: /Tnc
+            - link "Editorial Policy" [ref=f35e1907] [cursor=pointer]:
+              - /url: /editorial-policy-processes
+            - link "Return Policy" [ref=f35e1909] [cursor=pointer]:
+              - /url: /return-policy
+            - link "IP Policy" [ref=f35e1911] [cursor=pointer]:
+              - /url: /ip-policy
+            - link "Grievance Redressal Policy" [ref=f35e1913] [cursor=pointer]:
+              - /url: /grievance-redressal-policy
+            - link "Fake Jobs and Fraud Disclaimer" [ref=f35e1915] [cursor=pointer]:
+              - /url: /FakeJobsAndFraudDisclaimer
+        - generic [ref=f35e1917]:
+          - generic [ref=f35e1918]: Our Services
+          - generic [ref=f35e1919]:
+            - link "Order Medicines" [ref=f35e1920] [cursor=pointer]:
+              - /url: /
+            - link "Book Lab Tests" [ref=f35e1922] [cursor=pointer]:
+              - /url: /labs
+            - link "Consult a Doctor" [ref=f35e1924] [cursor=pointer]:
+              - /url: /online-doctor-consultation
+            - link "Ayurveda Articles" [ref=f35e1926] [cursor=pointer]:
+              - /url: /ayurveda
+            - link "Hindi Articles" [ref=f35e1928] [cursor=pointer]:
+              - /url: /hi/patanjali
+            - link "Care Plan" [ref=f35e1930] [cursor=pointer]:
+              - /url: /subscription-plan/subscriptions
+            - link "NABH" [ref=f35e1932] [cursor=pointer]:
+              - /url: /nabh
+        - generic [ref=f35e1934]:
+          - generic [ref=f35e1935]: Connect
+          - generic [ref=f35e1936]: Social Links
+          - generic [ref=f35e1937]:
+            - link "Visit us on facebook" [ref=f35e1939] [cursor=pointer]:
+              - /url: https://www.facebook.com/1mgOfficial
+            - link "Visit us on instagram" [ref=f35e1941] [cursor=pointer]:
+              - /url: https://www.instagram.com/1mgofficialpage/
+            - link "Visit us on twitter" [ref=f35e1943] [cursor=pointer]:
+              - /url: https://twitter.com/1mgofficial
+            - link "Visit us on youtube" [ref=f35e1945] [cursor=pointer]:
+              - /url: https://www.youtube.com/c/1mgofficial
+            - link "Visit us on linkedin" [ref=f35e1947] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/1mg
+            - link "Visit us on medium" [ref=f35e1949] [cursor=pointer]:
+              - /url: https://medium.com/1mgofficial
+        - generic [ref=f35e1950]:
+          - generic [ref=f35e1951]: Download the Tata 1mg app
+          - link "Download app from google_play" [ref=f35e1952] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.aranoah.healthkart.plus
+          - link "Download app from app_store" [ref=f35e1953] [cursor=pointer]:
+            - /url: https://itunes.apple.com/in/app/1mg/id554578419?mt=8
+      - generic [ref=f35e1954]:
+        - generic [ref=f35e1956]:
+          - generic [ref=f35e1957]: Reliable
+          - generic [ref=f35e1958]: All products displayed on Tata 1mg are procured from verified and licensed pharmacies. All labs listed on the platform are accredited
+        - generic [ref=f35e1960]:
+          - generic [ref=f35e1961]: Secure
+          - generic [ref=f35e1962]: Tata 1mg uses Secure Sockets Layer (SSL) 128-bit encryption and is Payment Card Industry Data Security Standard (PCI DSS) compliant
+        - generic [ref=f35e1964]:
+          - generic [ref=f35e1965]: Affordable
+          - generic [ref=f35e1966]: Find affordable medicine substitutes, save up to 50% on health products, up to 80% off on lab tests and free doctor consultations.
+      - generic [ref=f35e1968]:
+        - generic:
+          - link "Certification Badge"
+        - generic [ref=f35e1969]: India's only LegitScript and ISO/ IEC 27001:2022 certified online healthcare platform
+      - generic [ref=f35e1971]:
+        - button "Know more about Tata 1mg Accordion" [ref=f35e1972] [cursor=pointer]:
+          - generic [ref=f35e1973]:
+            - generic [ref=f35e1974]: Know more about Tata 1mg
+            - img "Accordion" [ref=f35e1976]
+        - generic:
+          - generic [ref=f35e1977]:
+            - generic [ref=f35e1978]: Access medical and health information
+            - generic [ref=f35e1979]: Tata 1mg provides you with medical information which is curated, written and verified by experts, accurate and trustworthy. Our experts create high-quality content about medicines, diseases, lab investigations, Over-The-Counter (OTC) health products, Ayurvedic herbs/ingredients, and alternative remedies.
+          - generic [ref=f35e1980]:
+            - generic [ref=f35e1981]: Order medicines online
+            - generic [ref=f35e1982]: Get free medicine home delivery in over 1800 cities across India. You can also order Ayurvedic, Homeopathic and other Over-The-Counter (OTC) health products. Your safety is our top priority. All products displayed on Tata 1mg are procured from verified and licensed pharmacies.
+          - generic [ref=f35e1983]:
+            - generic [ref=f35e1984]: Book lab tests
+            - generic [ref=f35e1985]: Book any lab tests and preventive health packages from certified labs and get tested from the comfort of your home. Enjoy free home sample collection, view reports online and consult a doctor online for free.
+          - generic [ref=f35e1986]:
+            - generic [ref=f35e1987]: Consult a doctor online
+            - generic [ref=f35e1988]: Got a health query? Consult doctors online from the comfort of your home for free. Chat privately with our registered medical specialists to connect directly with verified doctors. Your privacy is guaranteed.
+      - generic [ref=f35e1989]: © 2026 Tata 1mg. All rights reserved. All medicines are dispensed in compliance with the Drugs and Cosmetics Act, 1940 and Drugs and Cosmetics Rules, 1945. We do not process requests for Schedule X and habit forming drugs.
+      - generic [ref=f35e1990]: Our payment partners

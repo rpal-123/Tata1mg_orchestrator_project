@@ -1,0 +1,212 @@
+- generic [ref=f52e2]:
+  - generic [ref=f52e5]:
+    - generic [ref=f52e6]:
+      - link [ref=f52e7] [cursor=pointer]:
+        - /url: /labs/
+      - generic [ref=f52e8]:
+        - link "MEDICINES" [ref=f52e9] [cursor=pointer]:
+          - /url: /
+        - link "LAB TESTS" [ref=f52e11] [cursor=pointer]:
+          - /url: /labs/
+        - link "CONSULT DOCTORS" [ref=f52e13] [cursor=pointer]:
+          - /url: /online-doctor-consultation
+        - link "CANCER CARE" [ref=f52e15] [cursor=pointer]:
+          - /url: /cancer-care/home
+        - link "AYURVEDA" [ref=f52e17] [cursor=pointer]:
+          - /url: /ayurveda
+        - link "PARTNERSHIPS" [ref=f52e19] [cursor=pointer]:
+          - /url: /partnerships
+        - link "CORPORATES" [ref=f52e21] [cursor=pointer]:
+          - /url: /partnerships/corporate-wellness
+        - link "CARE PLAN" [ref=f52e23] [cursor=pointer]:
+          - /url: /subscription-plan/subscriptions
+    - generic [ref=f52e25]:
+      - generic [ref=f52e27]:
+        - link "Login" [ref=f52e28]
+        - generic [ref=f52e30]: "|"
+        - link "Signup" [ref=f52e31]
+      - link [ref=f52e33] [cursor=pointer]:
+        - /url: /labs/cart
+      - link "Need Help?" [ref=f52e34] [cursor=pointer]:
+        - /url: /help
+  - main [ref=f52e37]:
+    - main "Labs Home Page" [ref=f52e38]:
+      - generic [ref=f52e39]:
+        - generic [ref=f52e42]:
+          - generic [ref=f52e43]:
+            - heading "Book lab tests online from trusted and certified labs" [level=1] [ref=f52e44]
+            - generic [ref=f52e46]:
+              - textbox "Search city" [ref=f52e51]: Gurgaon
+              - textbox "Search tests or full body checkups" [ref=f52e57]
+            - generic [ref=f52e59]:
+              - button "Book via <b>Phone Call</b>" [ref=f52e60] [cursor=pointer]:
+                - generic [ref=f52e61]: Book via Phone Call
+              - button "Quick <b>Order</b>" [ref=f52e62] [cursor=pointer]:
+                - generic [ref=f52e63]: Quick Order
+              - button "Book via <b>Whatsapp</b>" [ref=f52e64] [cursor=pointer]:
+                - generic [ref=f52e65]: Book via Whatsapp
+            - generic [ref=f52e66]:
+              - heading "Find tests & packages for your needs" [level=2] [ref=f52e68]
+              - generic [ref=f52e69]:
+                - generic [ref=f52e70]:
+                  - link [ref=f52e71] [cursor=pointer]:
+                    - /url: /labs/tests?test_type=package&browse_by=health-categories&browse_by_id=full-body-check-up-62
+                    - heading "Full Body Packages" [level=3] [ref=f52e73]:
+                      - text: Full Body
+                      - generic [ref=f52e74]: Packages
+                  - link [ref=f52e75] [cursor=pointer]:
+                    - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=radiology-test-567
+                    - heading "X Rays, Scans & More" [level=3] [ref=f52e77]:
+                      - text: X Rays, Scans &
+                      - generic [ref=f52e78]: More
+                - generic [ref=f52e79]:
+                  - link [ref=f52e80] [cursor=pointer]:
+                    - /url: /labs/tests?test_type=package&browse_by=health-categories&browse_by_id=fever-55
+                    - heading "Fever Tests" [level=3] [ref=f52e82]
+                  - link [ref=f52e83] [cursor=pointer]:
+                    - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=diabetes-test-509
+                    - heading "Diabetes Tests" [level=3] [ref=f52e85]
+                  - link [ref=f52e86] [cursor=pointer]:
+                    - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=vitamin-tests-68
+                    - heading "Vitamins Tests" [level=3] [ref=f52e88]
+          - generic [ref=f52e92]:
+            - generic [ref=f52e93]:
+              - generic [ref=f52e95]:
+                - generic [ref=f52e96]: Trusted NABL certified labs
+                - generic [ref=f52e97]: Hygienic & safety assured testing
+              - generic [ref=f52e99]:
+                - generic [ref=f52e100]: Home sample collection
+                - generic [ref=f52e101]: Safe pickup at your doorstep
+            - generic [ref=f52e102]:
+              - generic [ref=f52e104]:
+                - generic [ref=f52e105]: Wide coverage across india
+                - generic [ref=f52e106]: Most trusted service in 75+ cities
+              - generic [ref=f52e108]:
+                - generic [ref=f52e109]: Fast, accurate reports
+                - generic [ref=f52e110]: Doctor-verified, delivered on time
+        - generic [ref=f52e113]:
+          - heading "Tests and packages for your health needs" [level=2] [ref=f52e116]
+          - generic [ref=f52e118]:
+            - link [ref=f52e120] [cursor=pointer]:
+              - /url: /labs/tests?test_type=package&browse_by=health-categories&browse_by_id=men%27s%20health-64
+              - button [ref=f52e121]:
+                - heading "Men" [level=3] [ref=f52e122]
+            - link [ref=f52e124] [cursor=pointer]:
+              - /url: /labs/tests?test_type=package&browse_by=health-categories&browse_by_id=women%27s%20health-59
+              - button [ref=f52e125]:
+                - heading "Women" [level=3] [ref=f52e126]
+            - link [ref=f52e128] [cursor=pointer]:
+              - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=liver-kidney-396
+              - button [ref=f52e129]:
+                - heading "Liver & Kidney" [level=3] [ref=f52e130]
+            - link [ref=f52e132] [cursor=pointer]:
+              - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=Thyroid-Tests-83
+              - button [ref=f52e133]:
+                - heading "Thyroid" [level=3] [ref=f52e134]
+            - link [ref=f52e136] [cursor=pointer]:
+              - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=hormone-tests-69
+              - button [ref=f52e137]:
+                - heading "Hormones" [level=3] [ref=f52e138]
+            - link [ref=f52e140] [cursor=pointer]:
+              - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=allergy-profiles-61
+              - button [ref=f52e141]:
+                - heading "Allergy" [level=3] [ref=f52e142]
+        - generic [ref=f52e146]:
+          - generic [ref=f52e148]:
+            - button "Previous" [ref=f52e149] [cursor=pointer]
+            - button "Next" [ref=f52e150] [cursor=pointer]
+          - generic [ref=f52e151]:
+            - generic:
+              - img "NABL Labs" [ref=f52e154] [cursor=pointer]
+              - img "CAP Accredited" [ref=f52e157] [cursor=pointer]
+              - img "Bharose ka Badge" [ref=f52e160] [cursor=pointer]
+              - img "Trust what you see" [ref=f52e163] [cursor=pointer]
+              - img "National Reference Lab" [ref=f52e166] [cursor=pointer]
+          - button "Pause auto-scroll" [ref=f52e170] [cursor=pointer]: ⏸
+        - generic [ref=f52e173]:
+          - heading "Radiology tests, x-rays & scans" [level=2] [ref=f52e176]
+          - generic [ref=f52e178]:
+            - link [ref=f52e180] [cursor=pointer]:
+              - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=CT-scan-48
+              - button [ref=f52e181]:
+                - heading "CT Scan" [level=3] [ref=f52e182]
+            - link [ref=f52e184] [cursor=pointer]:
+              - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=ECG-test-43
+              - button [ref=f52e185]:
+                - heading "ECG" [level=3] [ref=f52e186]
+            - link [ref=f52e188] [cursor=pointer]:
+              - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=X-ray-51
+              - button [ref=f52e189]:
+                - heading "X-Ray" [level=3] [ref=f52e190]
+            - link [ref=f52e192] [cursor=pointer]:
+              - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=Ultrasound-52
+              - button [ref=f52e193]:
+                - heading "Ultrasound" [level=3] [ref=f52e194]
+            - link [ref=f52e196] [cursor=pointer]:
+              - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=MRI-50
+              - button [ref=f52e197]:
+                - heading "MRI" [level=3] [ref=f52e198]
+            - link [ref=f52e200] [cursor=pointer]:
+              - /url: /labs/tests?test_type=test&browse_by=health-categories&browse_by_id=Echo-Test-42
+              - button [ref=f52e201]:
+                - heading "Echo Test" [level=3] [ref=f52e202]
+        - generic [ref=f52e205]:
+          - heading "How does home sample collection work?" [level=2] [ref=f52e207]
+          - generic [ref=f52e209]:
+            - generic [ref=f52e211]:
+              - heading "Easy online booking" [level=3] [ref=f52e212]
+              - paragraph [ref=f52e213]: Search for tests and packages, book your preferred time slot and enter your address for seamless at-home lab tests.
+            - generic [ref=f52e215]:
+              - heading "Live tracking of phlebotomist" [level=3] [ref=f52e216]
+              - paragraph [ref=f52e217]: Track our trained phlebotomist's real time location for seamless sample collection.
+            - generic [ref=f52e219]:
+              - heading "Safe Sample Collection" [level=3] [ref=f52e220]
+              - paragraph [ref=f52e221]: Our phlebotomists follow strict safety protocols to collect samples safely at home and on time.
+            - generic [ref=f52e223]:
+              - heading "Sample received at lab" [level=3] [ref=f52e224]
+              - paragraph [ref=f52e225]: Samples are transported securely to our accredited labs with world-class machines for testing by qualified experts.
+            - generic [ref=f52e227]:
+              - heading "Quick, Doctor-Verified Reports" [level=3] [ref=f52e228]
+              - paragraph [ref=f52e229]: Get doctor-approved reports via email and WhatsApp, with options for doctor follow-ups and AI insights.
+        - generic [ref=f52e233]:
+          - heading "Download the Tata 1mg app. Trusted healthcare, at your fingertips." [level=2] [ref=f52e234]
+          - heading "Book tests, track reports, and get AI-powered health insights." [level=3] [ref=f52e235]
+          - generic [ref=f52e236]:
+            - generic [ref=f52e237]:
+              - generic [ref=f52e238] [cursor=pointer]
+              - generic [ref=f52e239] [cursor=pointer]
+            - generic [ref=f52e240]: or
+        - generic [ref=f52e247]:
+          - button [ref=f52e248] [cursor=pointer]:
+            - 'heading "Keep your health in check with Tata 1mg: Lab tests just a click away" [level=2] [ref=f52e249]'
+            - img "Toggle sections" [ref=f52e250]
+          - generic:
+            - generic [ref=f52e251]:
+              - heading "Tata 1mg brings care to health" [level=2] [ref=f52e252]
+              - paragraph [ref=f52e254]: Tata 1mg is India's leading digital healthcare platform. From ordering medicines online to consulting doctors online, Tata 1mg is that one place that aims to fulfill all your health needs within the comfort of your home. In fact, you don't even need to visit the diagnostic labs to get tests done. Tata 1mg has got that covered too.
+            - generic [ref=f52e255]:
+              - 'heading "Tata 1mg: Lab tests now at your doorstep" [level=2] [ref=f52e256]'
+              - generic [ref=f52e257]:
+                - paragraph [ref=f52e258]: Spending hours in a queue at a diagnostic lab or a hospital is now a thing of the past. With more than 45,00,000 lab tests booked, Tata 1mg labs is on a mission to give you a flawless healthcare experience by bringing 'care' to 'health'.
+                - paragraph [ref=f52e259]: With Tata 1mg labs, you can choose the diagnostic lab of your preference and get the hassle-free experience of a diagnostic center at the comfort of your home.
+                - paragraph [ref=f52e260]: You can choose the diagnostic lab of your choice and get your lab tests done at discounted prices with the quality of service kept intact.
+                - paragraph [ref=f52e261]: Wondering how to book a lab test? It's simple. You just need to search and add your tests, select the lab of your choice and schedule your test as per your suitable time slot. Once your test gets confirmed, a phlebotomist will be assigned to collect a sample from your home.
+            - generic [ref=f52e262]:
+              - heading "Need more help?" [level=2] [ref=f52e263]
+              - paragraph [ref=f52e265]:
+                - text: Just give us a
+                - strong [ref=f52e266]: call (18002122323)
+                - text: and we will help you complete your order.
+            - generic [ref=f52e267]:
+              - 'heading "Certified labs: For accessible and affordable experience" [level=2] [ref=f52e268]'
+              - paragraph [ref=f52e270]: We partner with various recognized diagnostic labs to make sure that you have a safe and smooth experience. To ensure quality and hygiene in sample collection and high accuracy in results, we partner with labs that are certified by international bodies like ISO (International Organization for Standardization), NABL (National Accreditation Board for testing and calibration laboratories) and CAP (College of American Pathologists).
+            - generic [ref=f52e271]:
+              - heading "The services we offer" [level=2] [ref=f52e272]
+              - generic [ref=f52e273]:
+                - paragraph [ref=f52e274]: As India's leading digital healthcare platforms, your health is our utmost priority. Apart from facilitating pathological tests, Tata 1mg is your one-stop place for booking radiology tests such as MRIs and CT scans. Not just this, we also offer a free package of diabetes tests for members of the Diabetes Care Plan.
+                - paragraph [ref=f52e275]: With a presence in cities like Delhi, Gurgaon, Noida, Mumbai, Pune, Hyderabad, Bangalore, Chennai, etc., through Tata 1mg, you can avail over 2,000 tests and get tested by 120+ top, verified labs at the best prices. You even have the option to compare tests and packages based on prices and lab ratings and choose accordingly.
+                - paragraph [ref=f52e276]: Need help with lab test results? Talk to more than 20 kinds of specialists on Tata 1mg and get your results verified by them.
+                - paragraph [ref=f52e277]: We have been making healthcare affordable and accessible since the day we started. We aim to bring care to health and continue doing so until everyone is well.
+                - paragraph [ref=f52e278]: Customer centricity is the core of our values. Our team of highly trained and experienced doctors, phlebotomists and pharmacists look into each order to give you a fulfilling experience.
+                - paragraph [ref=f52e279]:
+                  - strong [ref=f52e280]: Explore our labs now and book your tests today. Stay Healthy!
